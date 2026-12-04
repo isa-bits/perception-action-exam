@@ -1,0 +1,667 @@
+participant ;time;item;subscale;question;raw;rating;subscale_score 
+P01;11/24/2026 6:46:10;1;Noticing;When I am tense I notice where the tension is located in my body.;4 - Very Frequently;4;4.00
+P01;11/24/2026 6:46:10;2;Noticing;I notice when I am uncomfortable in my body.;5 - Always;5;4.00
+P01;11/24/2026 6:46:10;3;Noticing;I notice where in my body I am comfortable.;4 - Very Frequently;4;4.00
+P01;11/24/2026 6:46:10;4;Noticing;I notice changes in my breathing, such as whether it slows down or speeds up. ;3 - Occasionally;3;4.00
+P01;11/24/2026 6:46:10;5;Not-Distracting;I ignore physical tension or discomfort until they become more severe.;1 - Very Frequently;1;1.00
+P01;11/24/2026 6:46:10;6;Not-Distracting;I distract myself from sensations of discomfort.;1 - Very Frequently;1;1.00
+P01;11/24/2026 6:46:10;7;Not-Distracting;When I feel pain or discomfort, I try to power through it.;0 - Always;0;1.00
+P01;11/24/2026 6:46:10;8;Not-Distracting;I try to ignore pain.;1 - Very Frequently;1;1.00
+P01;11/24/2026 6:46:10;9;Not-Distracting;I push feelings of discomfort away by focusing on something.;1 - Very Frequently;1;1.00
+P01;11/24/2026 6:46:10;10;Not-Distracting;When I feel unpleasant body sensations, I occupy myself with something else so I don't have to feel them.;2 - Occasionally;2;1.00
+P01;11/24/2026 6:46:10;11;Not-Worrying;When I feel physical pain, I become upset.;2 - Occasionally;2;1.80
+P01;11/24/2026 6:46:10;12;Not-Worrying;I start to worry that something is wrong if I feel any discomfort.;1 - Very Frequently;1;1.80
+P01;11/24/2026 6:46:10;13;Not-Worrying;I can notice an unpleasant body sensation without worry about it.;3 - Occasionally;3;1.80
+P01;11/24/2026 6:46:10;14;Not-Worrying;I can stay calm and not worry when I have feelings of discomfort or pain.;1 - Very Rarely;1;1.80
+P01;11/24/2026 6:46:10;15;Not-Worrying;When I am in discomfort or pain I can't get it out of my mind.;2 - Occasionally;2;1.80
+P01;11/24/2026 6:46:10;16;Attention Regulation;I can pay attention to my breath without being distracted by things happening around me.;1 - Very Rarely;1;2.43
+P01;11/24/2026 6:46:10;17;Attention Regulation;I can maintain awareness of my inner bodily sensations even when there is a lot going on around me.;1 - Very Rarely;1;2.43
+P01;11/24/2026 6:46:10;18;Attention Regulation;When I am in converstation with someone, I can pay attention to my posture.;4 - Very Frequently;4;2.43
+P01;11/24/2026 6:46:10;19;Attention Regulation;I can return awareness to my body if I am distracted.;1 - Very Rarely;1;2.43
+P01;11/24/2026 6:46:10;20;Attention Regulation;I can refocus my attention from thinking to sensing my body.;3 - Occasionally;3;2.43
+P01;11/24/2026 6:46:10;21;Attention Regulation;I can maintain awareness of my whole body even when a part of me is in pain or discomfort.;3 - Occasionally;3;2.43
+P01;11/24/2026 6:46:10;22;Attention Regulation;I am able to consciously focus on my body as a whole.;4 - Very Frequently;4;2.43
+P01;11/24/2026 6:46:10;23;Emotional Awareness;I notice how my body changes when I am angry.;3 - Occasionally;3;3.80
+P01;11/24/2026 6:46:10;24;Emotional Awareness;When something is wrong in my life I can feel it in my body.;3 - Occasionally;3;3.80
+P01;11/24/2026 6:46:10;25;Emotional Awareness;I notice that my body feels different after a peaceful experience.;5 - Always;5;3.80
+P01;11/24/2026 6:46:10;26;Emotional Awareness;I notice that my breathing becomes free and easy when I feel comfortable.;5 - Always;5;3.80
+P01;11/24/2026 6:46:10;27;Emotional Awareness;I notice how my body changes when I feel happy / joyful.;3 - Occasionally;3;3.80
+P01;11/24/2026 6:46:10;28;Self-Regulation;When I feel overwhelmed I can find a calm place inside.;0 - Never;0;2.00
+P01;11/24/2026 6:46:10;29;Self-Regulation;When I bring awareness to my body I feel a sense of calm.;3 - Occasionally;3;2.00
+P01;11/24/2026 6:46:10;30;Self-Regulation;I can use my breath to reduce tension.;3 - Occasionally;3;2.00
+P01;11/24/2026 6:46:10;31;Self-Regulation;When I am caught up in thoughts, I can calm my mind by focusing on my body / breathing.;2 - Rarely;2;2.00
+P01;11/24/2026 6:46:10;32;Body Listening;I listen for information from my body about my emotional state.;4 - Very Frequently;4;2.33
+P01;11/24/2026 6:46:10;33;Body Listening;When I am upset, I take time to explore how my body feels.;1 - Very Rarely;1;2.33
+P01;11/24/2026 6:46:10;34;Body Listening;I listen to my body to inform me about what to do.;2 - Rarely;2;2.33
+P01;11/24/2026 6:46:10;35;Trusting;I am at home in my body.;2 - Rarely;2;2.00
+P01;11/24/2026 6:46:10;36;Trusting;I feel my body is a safe place.;1 - Very Rarely;1;2.00
+P01;11/24/2026 6:46:10;37;Trusting;I trust my body sensations.;3 - Occasionally;3;2.00
+P02;11/25/2026 11:02:22;1;Noticing;When I am tense I notice where the tension is located in my body.;3 - Occasionally;3;3.00
+P02;11/25/2026 11:02:22;2;Noticing;I notice when I am uncomfortable in my body.;3 - Occasionally;3;3.00
+P02;11/25/2026 11:02:22;3;Noticing;I notice where in my body I am comfortable.;3 - Occasionally;3;3.00
+P02;11/25/2026 11:02:22;4;Noticing;I notice changes in my breathing, such as whether it slows down or speeds up. ;3 - Occasionally;3;3.00
+P02;11/25/2026 11:02:22;5;Not-Distracting;I ignore physical tension or discomfort until they become more severe.;3 - Rarely;3;2.67
+P02;11/25/2026 11:02:22;6;Not-Distracting;I distract myself from sensations of discomfort.;2 - Occasionally;2;2.67
+P02;11/25/2026 11:02:22;7;Not-Distracting;When I feel pain or discomfort, I try to power through it.;4 - Very Rarely;4;2.67
+P02;11/25/2026 11:02:22;8;Not-Distracting;I try to ignore pain.;4 - Very Rarely;4;2.67
+P02;11/25/2026 11:02:22;9;Not-Distracting;I push feelings of discomfort away by focusing on something.;1 - Very Frequently;1;2.67
+P02;11/25/2026 11:02:22;10;Not-Distracting;When I feel unpleasant body sensations, I occupy myself with something else so I don't have to feel them.;2 - Occasionally;2;2.67
+P02;11/25/2026 11:02:22;11;Not-Worrying;When I feel physical pain, I become upset.;1 - Very Frequently;1;2.60
+P02;11/25/2026 11:02:22;12;Not-Worrying;I start to worry that something is wrong if I feel any discomfort.;3 - Rarely;3;2.60
+P02;11/25/2026 11:02:22;13;Not-Worrying;I can notice an unpleasant body sensation without worry about it.;3 - Occasionally;3;2.60
+P02;11/25/2026 11:02:22;14;Not-Worrying;I can stay calm and not worry when I have feelings of discomfort or pain.;3 - Occasionally;3;2.60
+P02;11/25/2026 11:02:22;15;Not-Worrying;When I am in discomfort or pain I can't get it out of my mind.;3 - Rarely;3;2.60
+P02;11/25/2026 11:02:22;16;Attention Regulation;I can pay attention to my breath without being distracted by things happening around me.;4 - Very Frequently;4;3.43
+P02;11/25/2026 11:02:22;17;Attention Regulation;I can maintain awareness of my inner bodily sensations even when there is a lot going on around me.;4 - Very Frequently;4;3.43
+P02;11/25/2026 11:02:22;18;Attention Regulation;When I am in converstation with someone, I can pay attention to my posture.;3 - Occasionally;3;3.43
+P02;11/25/2026 11:02:22;19;Attention Regulation;I can return awareness to my body if I am distracted.;4 - Very Frequently;4;3.43
+P02;11/25/2026 11:02:22;20;Attention Regulation;I can refocus my attention from thinking to sensing my body.;4 - Very Frequently;4;3.43
+P02;11/25/2026 11:02:22;21;Attention Regulation;I can maintain awareness of my whole body even when a part of me is in pain or discomfort.;2 - Rarely;2;3.43
+P02;11/25/2026 11:02:22;22;Attention Regulation;I am able to consciously focus on my body as a whole.;3 - Occasionally;3;3.43
+P02;11/25/2026 11:02:22;23;Emotional Awareness;I notice how my body changes when I am angry.;3 - Occasionally;3;4.20
+P02;11/25/2026 11:02:22;24;Emotional Awareness;When something is wrong in my life I can feel it in my body.;4 - Very Frequently;4;4.20
+P02;11/25/2026 11:02:22;25;Emotional Awareness;I notice that my body feels different after a peaceful experience.;5 - Always;5;4.20
+P02;11/25/2026 11:02:22;26;Emotional Awareness;I notice that my breathing becomes free and easy when I feel comfortable.;5 - Always;5;4.20
+P02;11/25/2026 11:02:22;27;Emotional Awareness;I notice how my body changes when I feel happy / joyful.;4 - Very Frequently;4;4.20
+P02;11/25/2026 11:02:22;28;Self-Regulation;When I feel overwhelmed I can find a calm place inside.;3 - Occasionally;3;3.00
+P02;11/25/2026 11:02:22;29;Self-Regulation;When I bring awareness to my body I feel a sense of calm.;3 - Occasionally;3;3.00
+P02;11/25/2026 11:02:22;30;Self-Regulation;I can use my breath to reduce tension.;3 - Occasionally;3;3.00
+P02;11/25/2026 11:02:22;31;Self-Regulation;When I am caught up in thoughts, I can calm my mind by focusing on my body / breathing.;3 - Occasionally;3;3.00
+P02;11/25/2026 11:02:22;32;Body Listening;I listen for information from my body about my emotional state.;3 - Occasionally;3;3.00
+P02;11/25/2026 11:02:22;33;Body Listening;When I am upset, I take time to explore how my body feels.;2 - Rarely;2;3.00
+P02;11/25/2026 11:02:22;34;Body Listening;I listen to my body to inform me about what to do.;4 - Very Frequently;4;3.00
+P02;11/25/2026 11:02:22;35;Trusting;I am at home in my body.;2 - Rarely;2;2.67
+P02;11/25/2026 11:02:22;36;Trusting;I feel my body is a safe place.;2 - Rarely;2;2.67
+P02;11/25/2026 11:02:22;37;Trusting;I trust my body sensations.;4 - Very Frequently;4;2.67
+P03;11/25/2026 4:04:43;1;Noticing;When I am tense I notice where the tension is located in my body.;2 - Rarely;2;2.75
+P03;11/25/2026 4:04:43;2;Noticing;I notice when I am uncomfortable in my body.;3 - Occasionally;3;2.75
+P03;11/25/2026 4:04:43;3;Noticing;I notice where in my body I am comfortable.;3 - Occasionally;3;2.75
+P03;11/25/2026 4:04:43;4;Noticing;I notice changes in my breathing, such as whether it slows down or speeds up. ;3 - Occasionally;3;2.75
+P03;11/25/2026 4:04:43;5;Not-Distracting;I ignore physical tension or discomfort until they become more severe.;2 - Occasionally;2;2.17
+P03;11/25/2026 4:04:43;6;Not-Distracting;I distract myself from sensations of discomfort.;2 - Occasionally;2;2.17
+P03;11/25/2026 4:04:43;7;Not-Distracting;When I feel pain or discomfort, I try to power through it.;1 - Very Frequently;1;2.17
+P03;11/25/2026 4:04:43;8;Not-Distracting;I try to ignore pain.;3 - Rarely;3;2.17
+P03;11/25/2026 4:04:43;9;Not-Distracting;I push feelings of discomfort away by focusing on something.;2 - Occasionally;2;2.17
+P03;11/25/2026 4:04:43;10;Not-Distracting;When I feel unpleasant body sensations, I occupy myself with something else so I don't have to feel them.;3 - Rarely;3;2.17
+P03;11/25/2026 4:04:43;11;Not-Worrying;When I feel physical pain, I become upset.;4 - Very Rarely;4;4.20
+P03;11/25/2026 4:04:43;12;Not-Worrying;I start to worry that something is wrong if I feel any discomfort.;4 - Very Rarely;4;4.20
+P03;11/25/2026 4:04:43;13;Not-Worrying;I can notice an unpleasant body sensation without worry about it.;4 - Very Frequently;4;4.20
+P03;11/25/2026 4:04:43;14;Not-Worrying;I can stay calm and not worry when I have feelings of discomfort or pain.;5 - Always;5;4.20
+P03;11/25/2026 4:04:43;15;Not-Worrying;When I am in discomfort or pain I can't get it out of my mind.;4 - Very Rarely;4;4.20
+P03;11/25/2026 4:04:43;16;Attention Regulation;I can pay attention to my breath without being distracted by things happening around me.;3 - Occasionally;3;3.43
+P03;11/25/2026 4:04:43;17;Attention Regulation;I can maintain awareness of my inner bodily sensations even when there is a lot going on around me.;3 - Occasionally;3;3.43
+P03;11/25/2026 4:04:43;18;Attention Regulation;When I am in converstation with someone, I can pay attention to my posture.;4 - Very Frequently;4;3.43
+P03;11/25/2026 4:04:43;19;Attention Regulation;I can return awareness to my body if I am distracted.;4 - Very Frequently;4;3.43
+P03;11/25/2026 4:04:43;20;Attention Regulation;I can refocus my attention from thinking to sensing my body.;3 - Occasionally;3;3.43
+P03;11/25/2026 4:04:43;21;Attention Regulation;I can maintain awareness of my whole body even when a part of me is in pain or discomfort.;4 - Very Frequently;4;3.43
+P03;11/25/2026 4:04:43;22;Attention Regulation;I am able to consciously focus on my body as a whole.;3 - Occasionally;3;3.43
+P03;11/25/2026 4:04:43;23;Emotional Awareness;I notice how my body changes when I am angry.;3 - Occasionally;3;3.00
+P03;11/25/2026 4:04:43;24;Emotional Awareness;When something is wrong in my life I can feel it in my body.;3 - Occasionally;3;3.00
+P03;11/25/2026 4:04:43;25;Emotional Awareness;I notice that my body feels different after a peaceful experience.;3 - Occasionally;3;3.00
+P03;11/25/2026 4:04:43;26;Emotional Awareness;I notice that my breathing becomes free and easy when I feel comfortable.;3 - Occasionally;3;3.00
+P03;11/25/2026 4:04:43;27;Emotional Awareness;I notice how my body changes when I feel happy / joyful.;3 - Occasionally;3;3.00
+P03;11/25/2026 4:04:43;28;Self-Regulation;When I feel overwhelmed I can find a calm place inside.;3 - Occasionally;3;3.50
+P03;11/25/2026 4:04:43;29;Self-Regulation;When I bring awareness to my body I feel a sense of calm.;4 - Very Frequently;4;3.50
+P03;11/25/2026 4:04:43;30;Self-Regulation;I can use my breath to reduce tension.;4 - Very Frequently;4;3.50
+P03;11/25/2026 4:04:43;31;Self-Regulation;When I am caught up in thoughts, I can calm my mind by focusing on my body / breathing.;3 - Occasionally;3;3.50
+P03;11/25/2026 4:04:43;32;Body Listening;I listen for information from my body about my emotional state.;4 - Very Frequently;4;3.33
+P03;11/25/2026 4:04:43;33;Body Listening;When I am upset, I take time to explore how my body feels.;3 - Occasionally;3;3.33
+P03;11/25/2026 4:04:43;34;Body Listening;I listen to my body to inform me about what to do.;3 - Occasionally;3;3.33
+P03;11/25/2026 4:04:43;35;Trusting;I am at home in my body.;3 - Occasionally;3;3.00
+P03;11/25/2026 4:04:43;36;Trusting;I feel my body is a safe place.;3 - Occasionally;3;3.00
+P03;11/25/2026 4:04:43;37;Trusting;I trust my body sensations.;3 - Occasionally;3;3.00
+P04;11/22/2026 3:20:33;1;Noticing;When I am tense I notice where the tension is located in my body.;3 - Occasionally;3;3.50
+P04;11/22/2026 3:20:33;2;Noticing;I notice when I am uncomfortable in my body.;4 - Very Frequently;4;3.50
+P04;11/22/2026 3:20:33;3;Noticing;I notice where in my body I am comfortable.;4 - Very Frequently;4;3.50
+P04;11/22/2026 3:20:33;4;Noticing;I notice changes in my breathing, such as whether it slows down or speeds up. ;3 - Occasionally;3;3.50
+P04;11/22/2026 3:20:33;5;Not-Distracting;I ignore physical tension or discomfort until they become more severe.;2 - Occasionally;2;1.67
+P04;11/22/2026 3:20:33;6;Not-Distracting;I distract myself from sensations of discomfort.;1 - Very Frequently;1;1.67
+P04;11/22/2026 3:20:33;7;Not-Distracting;When I feel pain or discomfort, I try to power through it.;1 - Very Frequently;1;1.67
+P04;11/22/2026 3:20:33;8;Not-Distracting;I try to ignore pain.;2 - Occasionally;2;1.67
+P04;11/22/2026 3:20:33;9;Not-Distracting;I push feelings of discomfort away by focusing on something.;2 - Occasionally;2;1.67
+P04;11/22/2026 3:20:33;10;Not-Distracting;When I feel unpleasant body sensations, I occupy myself with something else so I don't have to feel them.;2 - Occasionally;2;1.67
+P04;11/22/2026 3:20:33;11;Not-Worrying;When I feel physical pain, I become upset.;1 - Very Frequently;1;1.80
+P04;11/22/2026 3:20:33;12;Not-Worrying;I start to worry that something is wrong if I feel any discomfort.;3 - Rarely;3;1.80
+P04;11/22/2026 3:20:33;13;Not-Worrying;I can notice an unpleasant body sensation without worry about it.;3 - Occasionally;3;1.80
+P04;11/22/2026 3:20:33;14;Not-Worrying;I can stay calm and not worry when I have feelings of discomfort or pain.;2 - Rarely;2;1.80
+P04;11/22/2026 3:20:33;15;Not-Worrying;When I am in discomfort or pain I can't get it out of my mind.;0 - Always;0;1.80
+P04;11/22/2026 3:20:33;16;Attention Regulation;I can pay attention to my breath without being distracted by things happening around me.;2 - Rarely;2;2.43
+P04;11/22/2026 3:20:33;17;Attention Regulation;I can maintain awareness of my inner bodily sensations even when there is a lot going on around me.;3 - Occasionally;3;2.43
+P04;11/22/2026 3:20:33;18;Attention Regulation;When I am in converstation with someone, I can pay attention to my posture.;4 - Very Frequently;4;2.43
+P04;11/22/2026 3:20:33;19;Attention Regulation;I can return awareness to my body if I am distracted.;3 - Occasionally;3;2.43
+P04;11/22/2026 3:20:33;20;Attention Regulation;I can refocus my attention from thinking to sensing my body.;2 - Rarely;2;2.43
+P04;11/22/2026 3:20:33;21;Attention Regulation;I can maintain awareness of my whole body even when a part of me is in pain or discomfort.;2 - Rarely;2;2.43
+P04;11/22/2026 3:20:33;22;Attention Regulation;I am able to consciously focus on my body as a whole.;1 - Very Rarely;1;2.43
+P04;11/22/2026 3:20:33;23;Emotional Awareness;I notice how my body changes when I am angry.;3 - Occasionally;3;3.40
+P04;11/22/2026 3:20:33;24;Emotional Awareness;When something is wrong in my life I can feel it in my body.;3 - Occasionally;3;3.40
+P04;11/22/2026 3:20:33;25;Emotional Awareness;I notice that my body feels different after a peaceful experience.;4 - Very Frequently;4;3.40
+P04;11/22/2026 3:20:33;26;Emotional Awareness;I notice that my breathing becomes free and easy when I feel comfortable.;3 - Occasionally;3;3.40
+P04;11/22/2026 3:20:33;27;Emotional Awareness;I notice how my body changes when I feel happy / joyful.;4 - Very Frequently;4;3.40
+P04;11/22/2026 3:20:33;28;Self-Regulation;When I feel overwhelmed I can find a calm place inside.;0 - Never;0;1.75
+P04;11/22/2026 3:20:33;29;Self-Regulation;When I bring awareness to my body I feel a sense of calm.;2 - Rarely;2;1.75
+P04;11/22/2026 3:20:33;30;Self-Regulation;I can use my breath to reduce tension.;3 - Occasionally;3;1.75
+P04;11/22/2026 3:20:33;31;Self-Regulation;When I am caught up in thoughts, I can calm my mind by focusing on my body / breathing.;2 - Rarely;2;1.75
+P04;11/22/2026 3:20:33;32;Body Listening;I listen for information from my body about my emotional state.;3 - Occasionally;3;1.67
+P04;11/22/2026 3:20:33;33;Body Listening;When I am upset, I take time to explore how my body feels.;1 - Very Rarely;1;1.67
+P04;11/22/2026 3:20:33;34;Body Listening;I listen to my body to inform me about what to do.;1 - Very Rarely;1;1.67
+P04;11/22/2026 3:20:33;35;Trusting;I am at home in my body.;1 - Very Rarely;1;1.33
+P04;11/22/2026 3:20:33;36;Trusting;I feel my body is a safe place.;0 - Never;0;1.33
+P04;11/22/2026 3:20:33;37;Trusting;I trust my body sensations.;3 - Occasionally;3;1.33
+P05;11/24/2026 5:54:26;1;Noticing;When I am tense I notice where the tension is located in my body.;3 - Occasionally;3;3.25
+P05;11/24/2026 5:54:26;2;Noticing;I notice when I am uncomfortable in my body.;4 - Very Frequently;4;3.25
+P05;11/24/2026 5:54:26;3;Noticing;I notice where in my body I am comfortable.;2 - Rarely;2;3.25
+P05;11/24/2026 5:54:26;4;Noticing;I notice changes in my breathing, such as whether it slows down or speeds up. ;4 - Very Frequently;4;3.25
+P05;11/24/2026 5:54:26;5;Not-Distracting;I ignore physical tension or discomfort until they become more severe.;0 - Always;0;1.00
+P05;11/24/2026 5:54:26;6;Not-Distracting;I distract myself from sensations of discomfort.;2 - Occasionally;2;1.00
+P05;11/24/2026 5:54:26;7;Not-Distracting;When I feel pain or discomfort, I try to power through it.;0 - Always;0;1.00
+P05;11/24/2026 5:54:26;8;Not-Distracting;I try to ignore pain.;0 - Always;0;1.00
+P05;11/24/2026 5:54:26;9;Not-Distracting;I push feelings of discomfort away by focusing on something.;2 - Occasionally;2;1.00
+P05;11/24/2026 5:54:26;10;Not-Distracting;When I feel unpleasant body sensations, I occupy myself with something else so I don't have to feel them.;2 - Occasionally;2;1.00
+P05;11/24/2026 5:54:26;11;Not-Worrying;When I feel physical pain, I become upset.;3 - Rarely;3;3.00
+P05;11/24/2026 5:54:26;12;Not-Worrying;I start to worry that something is wrong if I feel any discomfort.;2 - Occasionally;2;3.00
+P05;11/24/2026 5:54:26;13;Not-Worrying;I can notice an unpleasant body sensation without worry about it.;4 - Very Frequently;4;3.00
+P05;11/24/2026 5:54:26;14;Not-Worrying;I can stay calm and not worry when I have feelings of discomfort or pain.;4 - Very Frequently;4;3.00
+P05;11/24/2026 5:54:26;15;Not-Worrying;When I am in discomfort or pain I can't get it out of my mind.;2 - Occasionally;2;3.00
+P05;11/24/2026 5:54:26;16;Attention Regulation;I can pay attention to my breath without being distracted by things happening around me.;3 - Occasionally;3;2.71
+P05;11/24/2026 5:54:26;17;Attention Regulation;I can maintain awareness of my inner bodily sensations even when there is a lot going on around me.;3 - Occasionally;3;2.71
+P05;11/24/2026 5:54:26;18;Attention Regulation;When I am in converstation with someone, I can pay attention to my posture.;4 - Very Frequently;4;2.71
+P05;11/24/2026 5:54:26;19;Attention Regulation;I can return awareness to my body if I am distracted.;3 - Occasionally;3;2.71
+P05;11/24/2026 5:54:26;20;Attention Regulation;I can refocus my attention from thinking to sensing my body.;3 - Occasionally;3;2.71
+P05;11/24/2026 5:54:26;21;Attention Regulation;I can maintain awareness of my whole body even when a part of me is in pain or discomfort.;1 - Very Rarely;1;2.71
+P05;11/24/2026 5:54:26;22;Attention Regulation;I am able to consciously focus on my body as a whole.;2 - Rarely;2;2.71
+P05;11/24/2026 5:54:26;23;Emotional Awareness;I notice how my body changes when I am angry.;2 - Rarely;2;3.20
+P05;11/24/2026 5:54:26;24;Emotional Awareness;When something is wrong in my life I can feel it in my body.;3 - Occasionally;3;3.20
+P05;11/24/2026 5:54:26;25;Emotional Awareness;I notice that my body feels different after a peaceful experience.;4 - Very Frequently;4;3.20
+P05;11/24/2026 5:54:26;26;Emotional Awareness;I notice that my breathing becomes free and easy when I feel comfortable.;3 - Occasionally;3;3.20
+P05;11/24/2026 5:54:26;27;Emotional Awareness;I notice how my body changes when I feel happy / joyful.;4 - Very Frequently;4;3.20
+P05;11/24/2026 5:54:26;28;Self-Regulation;When I feel overwhelmed I can find a calm place inside.;2 - Rarely;2;1.25
+P05;11/24/2026 5:54:26;29;Self-Regulation;When I bring awareness to my body I feel a sense of calm.;1 - Very Rarely;1;1.25
+P05;11/24/2026 5:54:26;30;Self-Regulation;I can use my breath to reduce tension.;1 - Very Rarely;1;1.25
+P05;11/24/2026 5:54:26;31;Self-Regulation;When I am caught up in thoughts, I can calm my mind by focusing on my body / breathing.;1 - Very Rarely;1;1.25
+P05;11/24/2026 5:54:26;32;Body Listening;I listen for information from my body about my emotional state.;1 - Very Rarely;1;1.33
+P05;11/24/2026 5:54:26;33;Body Listening;When I am upset, I take time to explore how my body feels.;1 - Very Rarely;1;1.33
+P05;11/24/2026 5:54:26;34;Body Listening;I listen to my body to inform me about what to do.;2 - Rarely;2;1.33
+P05;11/24/2026 5:54:26;35;Trusting;I am at home in my body.;2 - Rarely;2;2.00
+P05;11/24/2026 5:54:26;36;Trusting;I feel my body is a safe place.;1 - Very Rarely;1;2.00
+P05;11/24/2026 5:54:26;37;Trusting;I trust my body sensations.;3 - Occasionally;3;2.00
+P06;11/20/2026 5:58:08;1;Noticing;When I am tense I notice where the tension is located in my body.;1 - Very Rarely;1;2.75
+P06;11/20/2026 5:58:08;2;Noticing;I notice when I am uncomfortable in my body.;3 - Occasionally;3;2.75
+P06;11/20/2026 5:58:08;3;Noticing;I notice where in my body I am comfortable.;4 - Very Frequently;4;2.75
+P06;11/20/2026 5:58:08;4;Noticing;I notice changes in my breathing, such as whether it slows down or speeds up. ;3 - Occasionally;3;2.75
+P06;11/20/2026 5:58:08;5;Not-Distracting;I ignore physical tension or discomfort until they become more severe.;3 - Rarely;3;2.00
+P06;11/20/2026 5:58:08;6;Not-Distracting;I distract myself from sensations of discomfort.;2 - Occasionally;2;2.00
+P06;11/20/2026 5:58:08;7;Not-Distracting;When I feel pain or discomfort, I try to power through it.;2 - Occasionally;2;2.00
+P06;11/20/2026 5:58:08;8;Not-Distracting;I try to ignore pain.;2 - Occasionally;2;2.00
+P06;11/20/2026 5:58:08;9;Not-Distracting;I push feelings of discomfort away by focusing on something.;2 - Occasionally;2;2.00
+P06;11/20/2026 5:58:08;10;Not-Distracting;When I feel unpleasant body sensations, I occupy myself with something else so I don't have to feel them.;1 - Very Frequently;1;2.00
+P06;11/20/2026 5:58:08;11;Not-Worrying;When I feel physical pain, I become upset.;3 - Rarely;3;3.20
+P06;11/20/2026 5:58:08;12;Not-Worrying;I start to worry that something is wrong if I feel any discomfort.;4 - Very Rarely;4;3.20
+P06;11/20/2026 5:58:08;13;Not-Worrying;I can notice an unpleasant body sensation without worry about it.;3 - Occasionally;3;3.20
+P06;11/20/2026 5:58:08;14;Not-Worrying;I can stay calm and not worry when I have feelings of discomfort or pain.;3 - Occasionally;3;3.20
+P06;11/20/2026 5:58:08;15;Not-Worrying;When I am in discomfort or pain I can't get it out of my mind.;3 - Rarely;3;3.20
+P06;11/20/2026 5:58:08;16;Attention Regulation;I can pay attention to my breath without being distracted by things happening around me.;3 - Occasionally;3;2.86
+P06;11/20/2026 5:58:08;17;Attention Regulation;I can maintain awareness of my inner bodily sensations even when there is a lot going on around me.;2 - Rarely;2;2.86
+P06;11/20/2026 5:58:08;18;Attention Regulation;When I am in converstation with someone, I can pay attention to my posture.;3 - Occasionally;3;2.86
+P06;11/20/2026 5:58:08;19;Attention Regulation;I can return awareness to my body if I am distracted.;3 - Occasionally;3;2.86
+P06;11/20/2026 5:58:08;20;Attention Regulation;I can refocus my attention from thinking to sensing my body.;3 - Occasionally;3;2.86
+P06;11/20/2026 5:58:08;21;Attention Regulation;I can maintain awareness of my whole body even when a part of me is in pain or discomfort.;3 - Occasionally;3;2.86
+P06;11/20/2026 5:58:08;22;Attention Regulation;I am able to consciously focus on my body as a whole.;3 - Occasionally;3;2.86
+P06;11/20/2026 5:58:08;23;Emotional Awareness;I notice how my body changes when I am angry.;2 - Rarely;2;3.00
+P06;11/20/2026 5:58:08;24;Emotional Awareness;When something is wrong in my life I can feel it in my body.;1 - Very Rarely;1;3.00
+P06;11/20/2026 5:58:08;25;Emotional Awareness;I notice that my body feels different after a peaceful experience.;4 - Very Frequently;4;3.00
+P06;11/20/2026 5:58:08;26;Emotional Awareness;I notice that my breathing becomes free and easy when I feel comfortable.;4 - Very Frequently;4;3.00
+P06;11/20/2026 5:58:08;27;Emotional Awareness;I notice how my body changes when I feel happy / joyful.;4 - Very Frequently;4;3.00
+P06;11/20/2026 5:58:08;28;Self-Regulation;When I feel overwhelmed I can find a calm place inside.;3 - Occasionally;3;2.75
+P06;11/20/2026 5:58:08;29;Self-Regulation;When I bring awareness to my body I feel a sense of calm.;3 - Occasionally;3;2.75
+P06;11/20/2026 5:58:08;30;Self-Regulation;I can use my breath to reduce tension.;3 - Occasionally;3;2.75
+P06;11/20/2026 5:58:08;31;Self-Regulation;When I am caught up in thoughts, I can calm my mind by focusing on my body / breathing.;2 - Rarely;2;2.75
+P06;11/20/2026 5:58:08;32;Body Listening;I listen for information from my body about my emotional state.;3 - Occasionally;3;3.00
+P06;11/20/2026 5:58:08;33;Body Listening;When I am upset, I take time to explore how my body feels.;3 - Occasionally;3;3.00
+P06;11/20/2026 5:58:08;34;Body Listening;I listen to my body to inform me about what to do.;3 - Occasionally;3;3.00
+P06;11/20/2026 5:58:08;35;Trusting;I am at home in my body.;3 - Occasionally;3;2.33
+P06;11/20/2026 5:58:08;36;Trusting;I feel my body is a safe place.;3 - Occasionally;3;2.33
+P06;11/20/2026 5:58:08;37;Trusting;I trust my body sensations.;1 - Very Rarely;1;2.33
+P07;11/24/2026 6:19:24;1;Noticing;When I am tense I notice where the tension is located in my body.;4 - Very Frequently;4;3.25
+P07;11/24/2026 6:19:24;2;Noticing;I notice when I am uncomfortable in my body.;4 - Very Frequently;4;3.25
+P07;11/24/2026 6:19:24;3;Noticing;I notice where in my body I am comfortable.;2 - Rarely;2;3.25
+P07;11/24/2026 6:19:24;4;Noticing;I notice changes in my breathing, such as whether it slows down or speeds up. ;3 - Occasionally;3;3.25
+P07;11/24/2026 6:19:24;5;Not-Distracting;I ignore physical tension or discomfort until they become more severe.;2 - Occasionally;2;1.33
+P07;11/24/2026 6:19:24;6;Not-Distracting;I distract myself from sensations of discomfort.;1 - Very Frequently;1;1.33
+P07;11/24/2026 6:19:24;7;Not-Distracting;When I feel pain or discomfort, I try to power through it.;1 - Very Frequently;1;1.33
+P07;11/24/2026 6:19:24;8;Not-Distracting;I try to ignore pain.;2 - Occasionally;2;1.33
+P07;11/24/2026 6:19:24;9;Not-Distracting;I push feelings of discomfort away by focusing on something.;1 - Very Frequently;1;1.33
+P07;11/24/2026 6:19:24;10;Not-Distracting;When I feel unpleasant body sensations, I occupy myself with something else so I don't have to feel them.;1 - Very Frequently;1;1.33
+P07;11/24/2026 6:19:24;11;Not-Worrying;When I feel physical pain, I become upset.;2 - Occasionally;2;2.80
+P07;11/24/2026 6:19:24;12;Not-Worrying;I start to worry that something is wrong if I feel any discomfort.;3 - Rarely;3;2.80
+P07;11/24/2026 6:19:24;13;Not-Worrying;I can notice an unpleasant body sensation without worry about it.;3 - Occasionally;3;2.80
+P07;11/24/2026 6:19:24;14;Not-Worrying;I can stay calm and not worry when I have feelings of discomfort or pain.;3 - Occasionally;3;2.80
+P07;11/24/2026 6:19:24;15;Not-Worrying;When I am in discomfort or pain I can't get it out of my mind.;3 - Rarely;3;2.80
+P07;11/24/2026 6:19:24;16;Attention Regulation;I can pay attention to my breath without being distracted by things happening around me.;3 - Occasionally;3;2.86
+P07;11/24/2026 6:19:24;17;Attention Regulation;I can maintain awareness of my inner bodily sensations even when there is a lot going on around me.;2 - Rarely;2;2.86
+P07;11/24/2026 6:19:24;18;Attention Regulation;When I am in converstation with someone, I can pay attention to my posture.;3 - Occasionally;3;2.86
+P07;11/24/2026 6:19:24;19;Attention Regulation;I can return awareness to my body if I am distracted.;4 - Very Frequently;4;2.86
+P07;11/24/2026 6:19:24;20;Attention Regulation;I can refocus my attention from thinking to sensing my body.;3 - Occasionally;3;2.86
+P07;11/24/2026 6:19:24;21;Attention Regulation;I can maintain awareness of my whole body even when a part of me is in pain or discomfort.;3 - Occasionally;3;2.86
+P07;11/24/2026 6:19:24;22;Attention Regulation;I am able to consciously focus on my body as a whole.;2 - Rarely;2;2.86
+P07;11/24/2026 6:19:24;23;Emotional Awareness;I notice how my body changes when I am angry.;2 - Rarely;2;2.80
+P07;11/24/2026 6:19:24;24;Emotional Awareness;When something is wrong in my life I can feel it in my body.;3 - Occasionally;3;2.80
+P07;11/24/2026 6:19:24;25;Emotional Awareness;I notice that my body feels different after a peaceful experience.;4 - Very Frequently;4;2.80
+P07;11/24/2026 6:19:24;26;Emotional Awareness;I notice that my breathing becomes free and easy when I feel comfortable.;3 - Occasionally;3;2.80
+P07;11/24/2026 6:19:24;27;Emotional Awareness;I notice how my body changes when I feel happy / joyful.;2 - Rarely;2;2.80
+P07;11/24/2026 6:19:24;28;Self-Regulation;When I feel overwhelmed I can find a calm place inside.;1 - Very Rarely;1;2.00
+P07;11/24/2026 6:19:24;29;Self-Regulation;When I bring awareness to my body I feel a sense of calm.;2 - Rarely;2;2.00
+P07;11/24/2026 6:19:24;30;Self-Regulation;I can use my breath to reduce tension.;2 - Rarely;2;2.00
+P07;11/24/2026 6:19:24;31;Self-Regulation;When I am caught up in thoughts, I can calm my mind by focusing on my body / breathing.;3 - Occasionally;3;2.00
+P07;11/24/2026 6:19:24;32;Body Listening;I listen for information from my body about my emotional state.;2 - Rarely;2;1.67
+P07;11/24/2026 6:19:24;33;Body Listening;When I am upset, I take time to explore how my body feels.;0 - Never;0;1.67
+P07;11/24/2026 6:19:24;34;Body Listening;I listen to my body to inform me about what to do.;3 - Occasionally;3;1.67
+P07;11/24/2026 6:19:24;35;Trusting;I am at home in my body.;4 - Very Frequently;4;4.00
+P07;11/24/2026 6:19:24;36;Trusting;I feel my body is a safe place.;4 - Very Frequently;4;4.00
+P07;11/24/2026 6:19:24;37;Trusting;I trust my body sensations.;4 - Very Frequently;4;4.00
+P09;11/20/2026 4:59:49;1;Noticing;When I am tense I notice where the tension is located in my body.;3 - Occasionally;3;3.00
+P09;11/20/2026 4:59:49;2;Noticing;I notice when I am uncomfortable in my body.;4 - Very Frequently;4;3.00
+P09;11/20/2026 4:59:49;3;Noticing;I notice where in my body I am comfortable.;2 - Rarely;2;3.00
+P09;11/20/2026 4:59:49;4;Noticing;I notice changes in my breathing, such as whether it slows down or speeds up. ;3 - Occasionally;3;3.00
+P09;11/20/2026 4:59:49;5;Not-Distracting;I ignore physical tension or discomfort until they become more severe.;1 - Very Frequently;1;1.50
+P09;11/20/2026 4:59:49;6;Not-Distracting;I distract myself from sensations of discomfort.;0 - Always;0;1.50
+P09;11/20/2026 4:59:49;7;Not-Distracting;When I feel pain or discomfort, I try to power through it.;2 - Occasionally;2;1.50
+P09;11/20/2026 4:59:49;8;Not-Distracting;I try to ignore pain.;2 - Occasionally;2;1.50
+P09;11/20/2026 4:59:49;9;Not-Distracting;I push feelings of discomfort away by focusing on something.;1 - Very Frequently;1;1.50
+P09;11/20/2026 4:59:49;10;Not-Distracting;When I feel unpleasant body sensations, I occupy myself with something else so I don't have to feel them.;3 - Rarely;3;1.50
+P09;11/20/2026 4:59:49;11;Not-Worrying;When I feel physical pain, I become upset.;3 - Rarely;3;2.80
+P09;11/20/2026 4:59:49;12;Not-Worrying;I start to worry that something is wrong if I feel any discomfort.;3 - Rarely;3;2.80
+P09;11/20/2026 4:59:49;13;Not-Worrying;I can notice an unpleasant body sensation without worry about it.;1 - Very Rarely;1;2.80
+P09;11/20/2026 4:59:49;14;Not-Worrying;I can stay calm and not worry when I have feelings of discomfort or pain.;3 - Occasionally;3;2.80
+P09;11/20/2026 4:59:49;15;Not-Worrying;When I am in discomfort or pain I can't get it out of my mind.;4 - Very Rarely;4;2.80
+P09;11/20/2026 4:59:49;16;Attention Regulation;I can pay attention to my breath without being distracted by things happening around me.;0 - Never;0;2.14
+P09;11/20/2026 4:59:49;17;Attention Regulation;I can maintain awareness of my inner bodily sensations even when there is a lot going on around me.;1 - Very Rarely;1;2.14
+P09;11/20/2026 4:59:49;18;Attention Regulation;When I am in converstation with someone, I can pay attention to my posture.;4 - Very Frequently;4;2.14
+P09;11/20/2026 4:59:49;19;Attention Regulation;I can return awareness to my body if I am distracted.;4 - Very Frequently;4;2.14
+P09;11/20/2026 4:59:49;20;Attention Regulation;I can refocus my attention from thinking to sensing my body.;3 - Occasionally;3;2.14
+P09;11/20/2026 4:59:49;21;Attention Regulation;I can maintain awareness of my whole body even when a part of me is in pain or discomfort.;2 - Rarely;2;2.14
+P09;11/20/2026 4:59:49;22;Attention Regulation;I am able to consciously focus on my body as a whole.;1 - Very Rarely;1;2.14
+P09;11/20/2026 4:59:49;23;Emotional Awareness;I notice how my body changes when I am angry.;1 - Very Rarely;1;0.80
+P09;11/20/2026 4:59:49;24;Emotional Awareness;When something is wrong in my life I can feel it in my body.;0 - Never;0;0.80
+P09;11/20/2026 4:59:49;25;Emotional Awareness;I notice that my body feels different after a peaceful experience.;1 - Very Rarely;1;0.80
+P09;11/20/2026 4:59:49;26;Emotional Awareness;I notice that my breathing becomes free and easy when I feel comfortable.;1 - Very Rarely;1;0.80
+P09;11/20/2026 4:59:49;27;Emotional Awareness;I notice how my body changes when I feel happy / joyful.;1 - Very Rarely;1;0.80
+P09;11/20/2026 4:59:49;28;Self-Regulation;When I feel overwhelmed I can find a calm place inside.;3 - Occasionally;3;2.75
+P09;11/20/2026 4:59:49;29;Self-Regulation;When I bring awareness to my body I feel a sense of calm.;3 - Occasionally;3;2.75
+P09;11/20/2026 4:59:49;30;Self-Regulation;I can use my breath to reduce tension.;3 - Occasionally;3;2.75
+P09;11/20/2026 4:59:49;31;Self-Regulation;When I am caught up in thoughts, I can calm my mind by focusing on my body / breathing.;2 - Rarely;2;2.75
+P09;11/20/2026 4:59:49;32;Body Listening;I listen for information from my body about my emotional state.;0 - Never;0;0.00
+P09;11/20/2026 4:59:49;33;Body Listening;When I am upset, I take time to explore how my body feels.;0 - Never;0;0.00
+P09;11/20/2026 4:59:49;34;Body Listening;I listen to my body to inform me about what to do.;0 - Never;0;0.00
+P09;11/20/2026 4:59:49;35;Trusting;I am at home in my body.;4 - Very Frequently;4;4.33
+P09;11/20/2026 4:59:49;36;Trusting;I feel my body is a safe place.;4 - Very Frequently;4;4.33
+P09;11/20/2026 4:59:49;37;Trusting;I trust my body sensations.;5 - Always;5;4.33
+P10;11/20/2026 3:40:53;1;Noticing;When I am tense I notice where the tension is located in my body.;3 - Occasionally;3;3.75
+P10;11/20/2026 3:40:53;2;Noticing;I notice when I am uncomfortable in my body.;4 - Very Frequently;4;3.75
+P10;11/20/2026 3:40:53;3;Noticing;I notice where in my body I am comfortable.;4 - Very Frequently;4;3.75
+P10;11/20/2026 3:40:53;4;Noticing;I notice changes in my breathing, such as whether it slows down or speeds up. ;4 - Very Frequently;4;3.75
+P10;11/20/2026 3:40:53;5;Not-Distracting;I ignore physical tension or discomfort until they become more severe.;2 - Occasionally;2;1.67
+P10;11/20/2026 3:40:53;6;Not-Distracting;I distract myself from sensations of discomfort.;2 - Occasionally;2;1.67
+P10;11/20/2026 3:40:53;7;Not-Distracting;When I feel pain or discomfort, I try to power through it.;1 - Very Frequently;1;1.67
+P10;11/20/2026 3:40:53;8;Not-Distracting;I try to ignore pain.;2 - Occasionally;2;1.67
+P10;11/20/2026 3:40:53;9;Not-Distracting;I push feelings of discomfort away by focusing on something.;2 - Occasionally;2;1.67
+P10;11/20/2026 3:40:53;10;Not-Distracting;When I feel unpleasant body sensations, I occupy myself with something else so I don't have to feel them.;1 - Very Frequently;1;1.67
+P10;11/20/2026 3:40:53;11;Not-Worrying;When I feel physical pain, I become upset.;2 - Occasionally;2;2.80
+P10;11/20/2026 3:40:53;12;Not-Worrying;I start to worry that something is wrong if I feel any discomfort.;2 - Occasionally;2;2.80
+P10;11/20/2026 3:40:53;13;Not-Worrying;I can notice an unpleasant body sensation without worry about it.;4 - Very Frequently;4;2.80
+P10;11/20/2026 3:40:53;14;Not-Worrying;I can stay calm and not worry when I have feelings of discomfort or pain.;4 - Very Frequently;4;2.80
+P10;11/20/2026 3:40:53;15;Not-Worrying;When I am in discomfort or pain I can't get it out of my mind.;2 - Occasionally;2;2.80
+P10;11/20/2026 3:40:53;16;Attention Regulation;I can pay attention to my breath without being distracted by things happening around me.;4 - Very Frequently;4;3.57
+P10;11/20/2026 3:40:53;17;Attention Regulation;I can maintain awareness of my inner bodily sensations even when there is a lot going on around me.;3 - Occasionally;3;3.57
+P10;11/20/2026 3:40:53;18;Attention Regulation;When I am in converstation with someone, I can pay attention to my posture.;3 - Occasionally;3;3.57
+P10;11/20/2026 3:40:53;19;Attention Regulation;I can return awareness to my body if I am distracted.;3 - Occasionally;3;3.57
+P10;11/20/2026 3:40:53;20;Attention Regulation;I can refocus my attention from thinking to sensing my body.;4 - Very Frequently;4;3.57
+P10;11/20/2026 3:40:53;21;Attention Regulation;I can maintain awareness of my whole body even when a part of me is in pain or discomfort.;4 - Very Frequently;4;3.57
+P10;11/20/2026 3:40:53;22;Attention Regulation;I am able to consciously focus on my body as a whole.;4 - Very Frequently;4;3.57
+P10;11/20/2026 3:40:53;23;Emotional Awareness;I notice how my body changes when I am angry.;3 - Occasionally;3;4.00
+P10;11/20/2026 3:40:53;24;Emotional Awareness;When something is wrong in my life I can feel it in my body.;4 - Very Frequently;4;4.00
+P10;11/20/2026 3:40:53;25;Emotional Awareness;I notice that my body feels different after a peaceful experience.;5 - Always;5;4.00
+P10;11/20/2026 3:40:53;26;Emotional Awareness;I notice that my breathing becomes free and easy when I feel comfortable.;4 - Very Frequently;4;4.00
+P10;11/20/2026 3:40:53;27;Emotional Awareness;I notice how my body changes when I feel happy / joyful.;4 - Very Frequently;4;4.00
+P10;11/20/2026 3:40:53;28;Self-Regulation;When I feel overwhelmed I can find a calm place inside.;4 - Very Frequently;4;4.00
+P10;11/20/2026 3:40:53;29;Self-Regulation;When I bring awareness to my body I feel a sense of calm.;4 - Very Frequently;4;4.00
+P10;11/20/2026 3:40:53;30;Self-Regulation;I can use my breath to reduce tension.;4 - Very Frequently;4;4.00
+P10;11/20/2026 3:40:53;31;Self-Regulation;When I am caught up in thoughts, I can calm my mind by focusing on my body / breathing.;4 - Very Frequently;4;4.00
+P10;11/20/2026 3:40:53;32;Body Listening;I listen for information from my body about my emotional state.;4 - Very Frequently;4;4.33
+P10;11/20/2026 3:40:53;33;Body Listening;When I am upset, I take time to explore how my body feels.;5 - Always;5;4.33
+P10;11/20/2026 3:40:53;34;Body Listening;I listen to my body to inform me about what to do.;4 - Very Frequently;4;4.33
+P10;11/20/2026 3:40:53;35;Trusting;I am at home in my body.;4 - Very Frequently;4;3.67
+P10;11/20/2026 3:40:53;36;Trusting;I feel my body is a safe place.;3 - Occasionally;3;3.67
+P10;11/20/2026 3:40:53;37;Trusting;I trust my body sensations.;4 - Very Frequently;4;3.67
+P11;11/19/2026 1:38:36;1;Noticing;When I am tense I notice where the tension is located in my body.;3 - Occasionally;3;3.00
+P11;11/19/2026 1:38:36;2;Noticing;I notice when I am uncomfortable in my body.;4 - Very Frequently;4;3.00
+P11;11/19/2026 1:38:36;3;Noticing;I notice where in my body I am comfortable.;3 - Occasionally;3;3.00
+P11;11/19/2026 1:38:36;4;Noticing;I notice changes in my breathing, such as whether it slows down or speeds up. ;2 - Rarely;2;3.00
+P11;11/19/2026 1:38:36;5;Not-Distracting;I ignore physical tension or discomfort until they become more severe.;3 - Rarely;3;2.67
+P11;11/19/2026 1:38:36;6;Not-Distracting;I distract myself from sensations of discomfort.;3 - Rarely;3;2.67
+P11;11/19/2026 1:38:36;7;Not-Distracting;When I feel pain or discomfort, I try to power through it.;3 - Rarely;3;2.67
+P11;11/19/2026 1:38:36;8;Not-Distracting;I try to ignore pain.;3 - Rarely;3;2.67
+P11;11/19/2026 1:38:36;9;Not-Distracting;I push feelings of discomfort away by focusing on something.;2 - Occasionally;2;2.67
+P11;11/19/2026 1:38:36;10;Not-Distracting;When I feel unpleasant body sensations, I occupy myself with something else so I don't have to feel them.;2 - Occasionally;2;2.67
+P11;11/19/2026 1:38:36;11;Not-Worrying;When I feel physical pain, I become upset.;3 - Rarely;3;2.60
+P11;11/19/2026 1:38:36;12;Not-Worrying;I start to worry that something is wrong if I feel any discomfort.;2 - Occasionally;2;2.60
+P11;11/19/2026 1:38:36;13;Not-Worrying;I can notice an unpleasant body sensation without worry about it.;3 - Occasionally;3;2.60
+P11;11/19/2026 1:38:36;14;Not-Worrying;I can stay calm and not worry when I have feelings of discomfort or pain.;3 - Occasionally;3;2.60
+P11;11/19/2026 1:38:36;15;Not-Worrying;When I am in discomfort or pain I can't get it out of my mind.;2 - Occasionally;2;2.60
+P11;11/19/2026 1:38:36;16;Attention Regulation;I can pay attention to my breath without being distracted by things happening around me.;3 - Occasionally;3;2.86
+P11;11/19/2026 1:38:36;17;Attention Regulation;I can maintain awareness of my inner bodily sensations even when there is a lot going on around me.;2 - Rarely;2;2.86
+P11;11/19/2026 1:38:36;18;Attention Regulation;When I am in converstation with someone, I can pay attention to my posture.;4 - Very Frequently;4;2.86
+P11;11/19/2026 1:38:36;19;Attention Regulation;I can return awareness to my body if I am distracted.;3 - Occasionally;3;2.86
+P11;11/19/2026 1:38:36;20;Attention Regulation;I can refocus my attention from thinking to sensing my body.;3 - Occasionally;3;2.86
+P11;11/19/2026 1:38:36;21;Attention Regulation;I can maintain awareness of my whole body even when a part of me is in pain or discomfort.;3 - Occasionally;3;2.86
+P11;11/19/2026 1:38:36;22;Attention Regulation;I am able to consciously focus on my body as a whole.;2 - Rarely;2;2.86
+P11;11/19/2026 1:38:36;23;Emotional Awareness;I notice how my body changes when I am angry.;1 - Very Rarely;1;2.20
+P11;11/19/2026 1:38:36;24;Emotional Awareness;When something is wrong in my life I can feel it in my body.;3 - Occasionally;3;2.20
+P11;11/19/2026 1:38:36;25;Emotional Awareness;I notice that my body feels different after a peaceful experience.;3 - Occasionally;3;2.20
+P11;11/19/2026 1:38:36;26;Emotional Awareness;I notice that my breathing becomes free and easy when I feel comfortable.;2 - Rarely;2;2.20
+P11;11/19/2026 1:38:36;27;Emotional Awareness;I notice how my body changes when I feel happy / joyful.;2 - Rarely;2;2.20
+P11;11/19/2026 1:38:36;28;Self-Regulation;When I feel overwhelmed I can find a calm place inside.;2 - Rarely;2;2.25
+P11;11/19/2026 1:38:36;29;Self-Regulation;When I bring awareness to my body I feel a sense of calm.;3 - Occasionally;3;2.25
+P11;11/19/2026 1:38:36;30;Self-Regulation;I can use my breath to reduce tension.;2 - Rarely;2;2.25
+P11;11/19/2026 1:38:36;31;Self-Regulation;When I am caught up in thoughts, I can calm my mind by focusing on my body / breathing.;2 - Rarely;2;2.25
+P11;11/19/2026 1:38:36;32;Body Listening;I listen for information from my body about my emotional state.;2 - Rarely;2;2.00
+P11;11/19/2026 1:38:36;33;Body Listening;When I am upset, I take time to explore how my body feels.;2 - Rarely;2;2.00
+P11;11/19/2026 1:38:36;34;Body Listening;I listen to my body to inform me about what to do.;2 - Rarely;2;2.00
+P11;11/19/2026 1:38:36;35;Trusting;I am at home in my body.;4 - Very Frequently;4;4.00
+P11;11/19/2026 1:38:36;36;Trusting;I feel my body is a safe place.;4 - Very Frequently;4;4.00
+P11;11/19/2026 1:38:36;37;Trusting;I trust my body sensations.;4 - Very Frequently;4;4.00
+P12;11/24/2026 4:12:29;1;Noticing;When I am tense I notice where the tension is located in my body.;4 - Very Frequently;4;3.75
+P12;11/24/2026 4:12:29;2;Noticing;I notice when I am uncomfortable in my body.;4 - Very Frequently;4;3.75
+P12;11/24/2026 4:12:29;3;Noticing;I notice where in my body I am comfortable.;3 - Occasionally;3;3.75
+P12;11/24/2026 4:12:29;4;Noticing;I notice changes in my breathing, such as whether it slows down or speeds up. ;4 - Very Frequently;4;3.75
+P12;11/24/2026 4:12:29;5;Not-Distracting;I ignore physical tension or discomfort until they become more severe.;2 - Occasionally;2;1.50
+P12;11/24/2026 4:12:29;6;Not-Distracting;I distract myself from sensations of discomfort.;1 - Very Frequently;1;1.50
+P12;11/24/2026 4:12:29;7;Not-Distracting;When I feel pain or discomfort, I try to power through it.;2 - Occasionally;2;1.50
+P12;11/24/2026 4:12:29;8;Not-Distracting;I try to ignore pain.;2 - Occasionally;2;1.50
+P12;11/24/2026 4:12:29;9;Not-Distracting;I push feelings of discomfort away by focusing on something.;1 - Very Frequently;1;1.50
+P12;11/24/2026 4:12:29;10;Not-Distracting;When I feel unpleasant body sensations, I occupy myself with something else so I don't have to feel them.;1 - Very Frequently;1;1.50
+P12;11/24/2026 4:12:29;11;Not-Worrying;When I feel physical pain, I become upset.;1 - Very Frequently;1;1.80
+P12;11/24/2026 4:12:29;12;Not-Worrying;I start to worry that something is wrong if I feel any discomfort.;2 - Occasionally;2;1.80
+P12;11/24/2026 4:12:29;13;Not-Worrying;I can notice an unpleasant body sensation without worry about it.;2 - Rarely;2;1.80
+P12;11/24/2026 4:12:29;14;Not-Worrying;I can stay calm and not worry when I have feelings of discomfort or pain.;3 - Occasionally;3;1.80
+P12;11/24/2026 4:12:29;15;Not-Worrying;When I am in discomfort or pain I can't get it out of my mind.;1 - Very Frequently;1;1.80
+P12;11/24/2026 4:12:29;16;Attention Regulation;I can pay attention to my breath without being distracted by things happening around me.;3 - Occasionally;3;3.14
+P12;11/24/2026 4:12:29;17;Attention Regulation;I can maintain awareness of my inner bodily sensations even when there is a lot going on around me.;3 - Occasionally;3;3.14
+P12;11/24/2026 4:12:29;18;Attention Regulation;When I am in converstation with someone, I can pay attention to my posture.;3 - Occasionally;3;3.14
+P12;11/24/2026 4:12:29;19;Attention Regulation;I can return awareness to my body if I am distracted.;4 - Very Frequently;4;3.14
+P12;11/24/2026 4:12:29;20;Attention Regulation;I can refocus my attention from thinking to sensing my body.;3 - Occasionally;3;3.14
+P12;11/24/2026 4:12:29;21;Attention Regulation;I can maintain awareness of my whole body even when a part of me is in pain or discomfort.;2 - Rarely;2;3.14
+P12;11/24/2026 4:12:29;22;Attention Regulation;I am able to consciously focus on my body as a whole.;4 - Very Frequently;4;3.14
+P12;11/24/2026 4:12:29;23;Emotional Awareness;I notice how my body changes when I am angry.;4 - Very Frequently;4;4.00
+P12;11/24/2026 4:12:29;24;Emotional Awareness;When something is wrong in my life I can feel it in my body.;5 - Always;5;4.00
+P12;11/24/2026 4:12:29;25;Emotional Awareness;I notice that my body feels different after a peaceful experience.;4 - Very Frequently;4;4.00
+P12;11/24/2026 4:12:29;26;Emotional Awareness;I notice that my breathing becomes free and easy when I feel comfortable.;3 - Occasionally;3;4.00
+P12;11/24/2026 4:12:29;27;Emotional Awareness;I notice how my body changes when I feel happy / joyful.;4 - Very Frequently;4;4.00
+P12;11/24/2026 4:12:29;28;Self-Regulation;When I feel overwhelmed I can find a calm place inside.;3 - Occasionally;3;3.25
+P12;11/24/2026 4:12:29;29;Self-Regulation;When I bring awareness to my body I feel a sense of calm.;3 - Occasionally;3;3.25
+P12;11/24/2026 4:12:29;30;Self-Regulation;I can use my breath to reduce tension.;3 - Occasionally;3;3.25
+P12;11/24/2026 4:12:29;31;Self-Regulation;When I am caught up in thoughts, I can calm my mind by focusing on my body / breathing.;4 - Very Frequently;4;3.25
+P12;11/24/2026 4:12:29;32;Body Listening;I listen for information from my body about my emotional state.;5 - Always;5;4.33
+P12;11/24/2026 4:12:29;33;Body Listening;When I am upset, I take time to explore how my body feels.;4 - Very Frequently;4;4.33
+P12;11/24/2026 4:12:29;34;Body Listening;I listen to my body to inform me about what to do.;4 - Very Frequently;4;4.33
+P12;11/24/2026 4:12:29;35;Trusting;I am at home in my body.;4 - Very Frequently;4;4.00
+P12;11/24/2026 4:12:29;36;Trusting;I feel my body is a safe place.;4 - Very Frequently;4;4.00
+P12;11/24/2026 4:12:29;37;Trusting;I trust my body sensations.;4 - Very Frequently;4;4.00
+P13;11/18/2026 3:49:51;1;Noticing;When I am tense I notice where the tension is located in my body.;4 - Very Frequently;4;3.25
+P13;11/18/2026 3:49:51;2;Noticing;I notice when I am uncomfortable in my body.;4 - Very Frequently;4;3.25
+P13;11/18/2026 3:49:51;3;Noticing;I notice where in my body I am comfortable.;2 - Rarely;2;3.25
+P13;11/18/2026 3:49:51;4;Noticing;I notice changes in my breathing, such as whether it slows down or speeds up. ;3 - Occasionally;3;3.25
+P13;11/18/2026 3:49:51;5;Not-Distracting;I ignore physical tension or discomfort until they become more severe.;2 - Occasionally;2;2.50
+P13;11/18/2026 3:49:51;6;Not-Distracting;I distract myself from sensations of discomfort.;3 - Rarely;3;2.50
+P13;11/18/2026 3:49:51;7;Not-Distracting;When I feel pain or discomfort, I try to power through it.;1 - Very Frequently;1;2.50
+P13;11/18/2026 3:49:51;8;Not-Distracting;I try to ignore pain.;2 - Occasionally;2;2.50
+P13;11/18/2026 3:49:51;9;Not-Distracting;I push feelings of discomfort away by focusing on something.;3 - Rarely;3;2.50
+P13;11/18/2026 3:49:51;10;Not-Distracting;When I feel unpleasant body sensations, I occupy myself with something else so I don't have to feel them.;4 - Very Rarely;4;2.50
+P13;11/18/2026 3:49:51;11;Not-Worrying;When I feel physical pain, I become upset.;1 - Very Frequently;1;2.80
+P13;11/18/2026 3:49:51;12;Not-Worrying;I start to worry that something is wrong if I feel any discomfort.;2 - Occasionally;2;2.80
+P13;11/18/2026 3:49:51;13;Not-Worrying;I can notice an unpleasant body sensation without worry about it.;4 - Very Frequently;4;2.80
+P13;11/18/2026 3:49:51;14;Not-Worrying;I can stay calm and not worry when I have feelings of discomfort or pain.;4 - Very Frequently;4;2.80
+P13;11/18/2026 3:49:51;15;Not-Worrying;When I am in discomfort or pain I can't get it out of my mind.;3 - Rarely;3;2.80
+P13;11/18/2026 3:49:51;16;Attention Regulation;I can pay attention to my breath without being distracted by things happening around me.;3 - Occasionally;3;3.43
+P13;11/18/2026 3:49:51;17;Attention Regulation;I can maintain awareness of my inner bodily sensations even when there is a lot going on around me.;2 - Rarely;2;3.43
+P13;11/18/2026 3:49:51;18;Attention Regulation;When I am in converstation with someone, I can pay attention to my posture.;4 - Very Frequently;4;3.43
+P13;11/18/2026 3:49:51;19;Attention Regulation;I can return awareness to my body if I am distracted.;4 - Very Frequently;4;3.43
+P13;11/18/2026 3:49:51;20;Attention Regulation;I can refocus my attention from thinking to sensing my body.;3 - Occasionally;3;3.43
+P13;11/18/2026 3:49:51;21;Attention Regulation;I can maintain awareness of my whole body even when a part of me is in pain or discomfort.;4 - Very Frequently;4;3.43
+P13;11/18/2026 3:49:51;22;Attention Regulation;I am able to consciously focus on my body as a whole.;4 - Very Frequently;4;3.43
+P13;11/18/2026 3:49:51;23;Emotional Awareness;I notice how my body changes when I am angry.;4 - Very Frequently;4;3.20
+P13;11/18/2026 3:49:51;24;Emotional Awareness;When something is wrong in my life I can feel it in my body.;4 - Very Frequently;4;3.20
+P13;11/18/2026 3:49:51;25;Emotional Awareness;I notice that my body feels different after a peaceful experience.;3 - Occasionally;3;3.20
+P13;11/18/2026 3:49:51;26;Emotional Awareness;I notice that my breathing becomes free and easy when I feel comfortable.;3 - Occasionally;3;3.20
+P13;11/18/2026 3:49:51;27;Emotional Awareness;I notice how my body changes when I feel happy / joyful.;2 - Rarely;2;3.20
+P13;11/18/2026 3:49:51;28;Self-Regulation;When I feel overwhelmed I can find a calm place inside.;3 - Occasionally;3;3.50
+P13;11/18/2026 3:49:51;29;Self-Regulation;When I bring awareness to my body I feel a sense of calm.;4 - Very Frequently;4;3.50
+P13;11/18/2026 3:49:51;30;Self-Regulation;I can use my breath to reduce tension.;3 - Occasionally;3;3.50
+P13;11/18/2026 3:49:51;31;Self-Regulation;When I am caught up in thoughts, I can calm my mind by focusing on my body / breathing.;4 - Very Frequently;4;3.50
+P13;11/18/2026 3:49:51;32;Body Listening;I listen for information from my body about my emotional state.;5 - Always;5;4.33
+P13;11/18/2026 3:49:51;33;Body Listening;When I am upset, I take time to explore how my body feels.;4 - Very Frequently;4;4.33
+P13;11/18/2026 3:49:51;34;Body Listening;I listen to my body to inform me about what to do.;4 - Very Frequently;4;4.33
+P13;11/18/2026 3:49:51;35;Trusting;I am at home in my body.;4 - Very Frequently;4;4.00
+P13;11/18/2026 3:49:51;36;Trusting;I feel my body is a safe place.;4 - Very Frequently;4;4.00
+P13;11/18/2026 3:49:51;37;Trusting;I trust my body sensations.;4 - Very Frequently;4;4.00
+P14;11/19/2026 1:55:55;1;Noticing;When I am tense I notice where the tension is located in my body.;3 - Occasionally;3;3.75
+P14;11/19/2026 1:55:55;2;Noticing;I notice when I am uncomfortable in my body.;5 - Always;5;3.75
+P14;11/19/2026 1:55:55;3;Noticing;I notice where in my body I am comfortable.;3 - Occasionally;3;3.75
+P14;11/19/2026 1:55:55;4;Noticing;I notice changes in my breathing, such as whether it slows down or speeds up. ;4 - Very Frequently;4;3.75
+P14;11/19/2026 1:55:55;5;Not-Distracting;I ignore physical tension or discomfort until they become more severe.;1 - Very Frequently;1;1.50
+P14;11/19/2026 1:55:55;6;Not-Distracting;I distract myself from sensations of discomfort.;2 - Occasionally;2;1.50
+P14;11/19/2026 1:55:55;7;Not-Distracting;When I feel pain or discomfort, I try to power through it.;1 - Very Frequently;1;1.50
+P14;11/19/2026 1:55:55;8;Not-Distracting;I try to ignore pain.;1 - Very Frequently;1;1.50
+P14;11/19/2026 1:55:55;9;Not-Distracting;I push feelings of discomfort away by focusing on something.;2 - Occasionally;2;1.50
+P14;11/19/2026 1:55:55;10;Not-Distracting;When I feel unpleasant body sensations, I occupy myself with something else so I don't have to feel them.;2 - Occasionally;2;1.50
+P14;11/19/2026 1:55:55;11;Not-Worrying;When I feel physical pain, I become upset.;4 - Very Rarely;4;3.20
+P14;11/19/2026 1:55:55;12;Not-Worrying;I start to worry that something is wrong if I feel any discomfort.;3 - Rarely;3;3.20
+P14;11/19/2026 1:55:55;13;Not-Worrying;I can notice an unpleasant body sensation without worry about it.;3 - Occasionally;3;3.20
+P14;11/19/2026 1:55:55;14;Not-Worrying;I can stay calm and not worry when I have feelings of discomfort or pain.;4 - Very Frequently;4;3.20
+P14;11/19/2026 1:55:55;15;Not-Worrying;When I am in discomfort or pain I can't get it out of my mind.;2 - Occasionally;2;3.20
+P14;11/19/2026 1:55:55;16;Attention Regulation;I can pay attention to my breath without being distracted by things happening around me.;4 - Very Frequently;4;2.86
+P14;11/19/2026 1:55:55;17;Attention Regulation;I can maintain awareness of my inner bodily sensations even when there is a lot going on around me.;3 - Occasionally;3;2.86
+P14;11/19/2026 1:55:55;18;Attention Regulation;When I am in converstation with someone, I can pay attention to my posture.;1 - Very Rarely;1;2.86
+P14;11/19/2026 1:55:55;19;Attention Regulation;I can return awareness to my body if I am distracted.;3 - Occasionally;3;2.86
+P14;11/19/2026 1:55:55;20;Attention Regulation;I can refocus my attention from thinking to sensing my body.;3 - Occasionally;3;2.86
+P14;11/19/2026 1:55:55;21;Attention Regulation;I can maintain awareness of my whole body even when a part of me is in pain or discomfort.;3 - Occasionally;3;2.86
+P14;11/19/2026 1:55:55;22;Attention Regulation;I am able to consciously focus on my body as a whole.;3 - Occasionally;3;2.86
+P14;11/19/2026 1:55:55;23;Emotional Awareness;I notice how my body changes when I am angry.;3 - Occasionally;3;4.00
+P14;11/19/2026 1:55:55;24;Emotional Awareness;When something is wrong in my life I can feel it in my body.;2 - Rarely;2;4.00
+P14;11/19/2026 1:55:55;25;Emotional Awareness;I notice that my body feels different after a peaceful experience.;5 - Always;5;4.00
+P14;11/19/2026 1:55:55;26;Emotional Awareness;I notice that my breathing becomes free and easy when I feel comfortable.;5 - Always;5;4.00
+P14;11/19/2026 1:55:55;27;Emotional Awareness;I notice how my body changes when I feel happy / joyful.;5 - Always;5;4.00
+P14;11/19/2026 1:55:55;28;Self-Regulation;When I feel overwhelmed I can find a calm place inside.;3 - Occasionally;3;3.00
+P14;11/19/2026 1:55:55;29;Self-Regulation;When I bring awareness to my body I feel a sense of calm.;3 - Occasionally;3;3.00
+P14;11/19/2026 1:55:55;30;Self-Regulation;I can use my breath to reduce tension.;4 - Very Frequently;4;3.00
+P14;11/19/2026 1:55:55;31;Self-Regulation;When I am caught up in thoughts, I can calm my mind by focusing on my body / breathing.;2 - Rarely;2;3.00
+P14;11/19/2026 1:55:55;32;Body Listening;I listen for information from my body about my emotional state.;2 - Rarely;2;2.00
+P14;11/19/2026 1:55:55;33;Body Listening;When I am upset, I take time to explore how my body feels.;2 - Rarely;2;2.00
+P14;11/19/2026 1:55:55;34;Body Listening;I listen to my body to inform me about what to do.;2 - Rarely;2;2.00
+P14;11/19/2026 1:55:55;35;Trusting;I am at home in my body.;5 - Always;5;4.67
+P14;11/19/2026 1:55:55;36;Trusting;I feel my body is a safe place.;5 - Always;5;4.67
+P14;11/19/2026 1:55:55;37;Trusting;I trust my body sensations.;4 - Very Frequently;4;4.67
+P17;11/25/2026 5:02:22;1;Noticing;When I am tense I notice where the tension is located in my body.;4 - Very Frequently;4;3.75
+P17;11/25/2026 5:02:22;2;Noticing;I notice when I am uncomfortable in my body.;4 - Very Frequently;4;3.75
+P17;11/25/2026 5:02:22;3;Noticing;I notice where in my body I am comfortable.;3 - Occasionally;3;3.75
+P17;11/25/2026 5:02:22;4;Noticing;I notice changes in my breathing, such as whether it slows down or speeds up. ;4 - Very Frequently;4;3.75
+P17;11/25/2026 5:02:22;5;Not-Distracting;I ignore physical tension or discomfort until they become more severe.;2 - Occasionally;2;1.33
+P17;11/25/2026 5:02:22;6;Not-Distracting;I distract myself from sensations of discomfort.;1 - Very Frequently;1;1.33
+P17;11/25/2026 5:02:22;7;Not-Distracting;When I feel pain or discomfort, I try to power through it.;1 - Very Frequently;1;1.33
+P17;11/25/2026 5:02:22;8;Not-Distracting;I try to ignore pain.;2 - Occasionally;2;1.33
+P17;11/25/2026 5:02:22;9;Not-Distracting;I push feelings of discomfort away by focusing on something.;1 - Very Frequently;1;1.33
+P17;11/25/2026 5:02:22;10;Not-Distracting;When I feel unpleasant body sensations, I occupy myself with something else so I don't have to feel them.;1 - Very Frequently;1;1.33
+P17;11/25/2026 5:02:22;11;Not-Worrying;When I feel physical pain, I become upset.;1 - Very Frequently;1;2.00
+P17;11/25/2026 5:02:22;12;Not-Worrying;I start to worry that something is wrong if I feel any discomfort.;2 - Occasionally;2;2.00
+P17;11/25/2026 5:02:22;13;Not-Worrying;I can notice an unpleasant body sensation without worry about it.;2 - Rarely;2;2.00
+P17;11/25/2026 5:02:22;14;Not-Worrying;I can stay calm and not worry when I have feelings of discomfort or pain.;2 - Rarely;2;2.00
+P17;11/25/2026 5:02:22;15;Not-Worrying;When I am in discomfort or pain I can't get it out of my mind.;3 - Rarely;3;2.00
+P17;11/25/2026 5:02:22;16;Attention Regulation;I can pay attention to my breath without being distracted by things happening around me.;3 - Occasionally;3;3.14
+P17;11/25/2026 5:02:22;17;Attention Regulation;I can maintain awareness of my inner bodily sensations even when there is a lot going on around me.;3 - Occasionally;3;3.14
+P17;11/25/2026 5:02:22;18;Attention Regulation;When I am in converstation with someone, I can pay attention to my posture.;3 - Occasionally;3;3.14
+P17;11/25/2026 5:02:22;19;Attention Regulation;I can return awareness to my body if I am distracted.;3 - Occasionally;3;3.14
+P17;11/25/2026 5:02:22;20;Attention Regulation;I can refocus my attention from thinking to sensing my body.;4 - Very Frequently;4;3.14
+P17;11/25/2026 5:02:22;21;Attention Regulation;I can maintain awareness of my whole body even when a part of me is in pain or discomfort.;3 - Occasionally;3;3.14
+P17;11/25/2026 5:02:22;22;Attention Regulation;I am able to consciously focus on my body as a whole.;3 - Occasionally;3;3.14
+P17;11/25/2026 5:02:22;23;Emotional Awareness;I notice how my body changes when I am angry.;2 - Rarely;2;3.00
+P17;11/25/2026 5:02:22;24;Emotional Awareness;When something is wrong in my life I can feel it in my body.;3 - Occasionally;3;3.00
+P17;11/25/2026 5:02:22;25;Emotional Awareness;I notice that my body feels different after a peaceful experience.;4 - Very Frequently;4;3.00
+P17;11/25/2026 5:02:22;26;Emotional Awareness;I notice that my breathing becomes free and easy when I feel comfortable.;3 - Occasionally;3;3.00
+P17;11/25/2026 5:02:22;27;Emotional Awareness;I notice how my body changes when I feel happy / joyful.;3 - Occasionally;3;3.00
+P17;11/25/2026 5:02:22;28;Self-Regulation;When I feel overwhelmed I can find a calm place inside.;2 - Rarely;2;2.50
+P17;11/25/2026 5:02:22;29;Self-Regulation;When I bring awareness to my body I feel a sense of calm.;2 - Rarely;2;2.50
+P17;11/25/2026 5:02:22;30;Self-Regulation;I can use my breath to reduce tension.;3 - Occasionally;3;2.50
+P17;11/25/2026 5:02:22;31;Self-Regulation;When I am caught up in thoughts, I can calm my mind by focusing on my body / breathing.;3 - Occasionally;3;2.50
+P17;11/25/2026 5:02:22;32;Body Listening;I listen for information from my body about my emotional state.;3 - Occasionally;3;2.00
+P17;11/25/2026 5:02:22;33;Body Listening;When I am upset, I take time to explore how my body feels.;1 - Very Rarely;1;2.00
+P17;11/25/2026 5:02:22;34;Body Listening;I listen to my body to inform me about what to do.;2 - Rarely;2;2.00
+P17;11/25/2026 5:02:22;35;Trusting;I am at home in my body.;3 - Occasionally;3;3.33
+P17;11/25/2026 5:02:22;36;Trusting;I feel my body is a safe place.;4 - Very Frequently;4;3.33
+P17;11/25/2026 5:02:22;37;Trusting;I trust my body sensations.;3 - Occasionally;3;3.33
+P18;11/24/2026 3:55:18;1;Noticing;When I am tense I notice where the tension is located in my body.;3 - Occasionally;3;2.25
+P18;11/24/2026 3:55:18;2;Noticing;I notice when I am uncomfortable in my body.;3 - Occasionally;3;2.25
+P18;11/24/2026 3:55:18;3;Noticing;I notice where in my body I am comfortable.;2 - Rarely;2;2.25
+P18;11/24/2026 3:55:18;4;Noticing;I notice changes in my breathing, such as whether it slows down or speeds up. ;1 - Very Rarely;1;2.25
+P18;11/24/2026 3:55:18;5;Not-Distracting;I ignore physical tension or discomfort until they become more severe.;1 - Very Frequently;1;0.67
+P18;11/24/2026 3:55:18;6;Not-Distracting;I distract myself from sensations of discomfort.;1 - Very Frequently;1;0.67
+P18;11/24/2026 3:55:18;7;Not-Distracting;When I feel pain or discomfort, I try to power through it.;1 - Very Frequently;1;0.67
+P18;11/24/2026 3:55:18;8;Not-Distracting;I try to ignore pain.;0 - Always;0;0.67
+P18;11/24/2026 3:55:18;9;Not-Distracting;I push feelings of discomfort away by focusing on something.;0 - Always;0;0.67
+P18;11/24/2026 3:55:18;10;Not-Distracting;When I feel unpleasant body sensations, I occupy myself with something else so I don't have to feel them.;1 - Very Frequently;1;0.67
+P18;11/24/2026 3:55:18;11;Not-Worrying;When I feel physical pain, I become upset.;4 - Very Rarely;4;4.00
+P18;11/24/2026 3:55:18;12;Not-Worrying;I start to worry that something is wrong if I feel any discomfort.;4 - Very Rarely;4;4.00
+P18;11/24/2026 3:55:18;13;Not-Worrying;I can notice an unpleasant body sensation without worry about it.;4 - Very Frequently;4;4.00
+P18;11/24/2026 3:55:18;14;Not-Worrying;I can stay calm and not worry when I have feelings of discomfort or pain.;4 - Very Frequently;4;4.00
+P18;11/24/2026 3:55:18;15;Not-Worrying;When I am in discomfort or pain I can't get it out of my mind.;4 - Very Rarely;4;4.00
+P18;11/24/2026 3:55:18;16;Attention Regulation;I can pay attention to my breath without being distracted by things happening around me.;3 - Occasionally;3;3.43
+P18;11/24/2026 3:55:18;17;Attention Regulation;I can maintain awareness of my inner bodily sensations even when there is a lot going on around me.;3 - Occasionally;3;3.43
+P18;11/24/2026 3:55:18;18;Attention Regulation;When I am in converstation with someone, I can pay attention to my posture.;2 - Rarely;2;3.43
+P18;11/24/2026 3:55:18;19;Attention Regulation;I can return awareness to my body if I am distracted.;3 - Occasionally;3;3.43
+P18;11/24/2026 3:55:18;20;Attention Regulation;I can refocus my attention from thinking to sensing my body.;3 - Occasionally;3;3.43
+P18;11/24/2026 3:55:18;21;Attention Regulation;I can maintain awareness of my whole body even when a part of me is in pain or discomfort.;5 - Always;5;3.43
+P18;11/24/2026 3:55:18;22;Attention Regulation;I am able to consciously focus on my body as a whole.;5 - Always;5;3.43
+P18;11/24/2026 3:55:18;23;Emotional Awareness;I notice how my body changes when I am angry.;1 - Very Rarely;1;1.60
+P18;11/24/2026 3:55:18;24;Emotional Awareness;When something is wrong in my life I can feel it in my body.;1 - Very Rarely;1;1.60
+P18;11/24/2026 3:55:18;25;Emotional Awareness;I notice that my body feels different after a peaceful experience.;5 - Always;5;1.60
+P18;11/24/2026 3:55:18;26;Emotional Awareness;I notice that my breathing becomes free and easy when I feel comfortable.;0 - Never;0;1.60
+P18;11/24/2026 3:55:18;27;Emotional Awareness;I notice how my body changes when I feel happy / joyful.;1 - Very Rarely;1;1.60
+P18;11/24/2026 3:55:18;28;Self-Regulation;When I feel overwhelmed I can find a calm place inside.;4 - Very Frequently;4;2.75
+P18;11/24/2026 3:55:18;29;Self-Regulation;When I bring awareness to my body I feel a sense of calm.;1 - Very Rarely;1;2.75
+P18;11/24/2026 3:55:18;30;Self-Regulation;I can use my breath to reduce tension.;4 - Very Frequently;4;2.75
+P18;11/24/2026 3:55:18;31;Self-Regulation;When I am caught up in thoughts, I can calm my mind by focusing on my body / breathing.;2 - Rarely;2;2.75
+P18;11/24/2026 3:55:18;32;Body Listening;I listen for information from my body about my emotional state.;0 - Never;0;0.67
+P18;11/24/2026 3:55:18;33;Body Listening;When I am upset, I take time to explore how my body feels.;0 - Never;0;0.67
+P18;11/24/2026 3:55:18;34;Body Listening;I listen to my body to inform me about what to do.;2 - Rarely;2;0.67
+P18;11/24/2026 3:55:18;35;Trusting;I am at home in my body.;4 - Very Frequently;4;3.67
+P18;11/24/2026 3:55:18;36;Trusting;I feel my body is a safe place.;4 - Very Frequently;4;3.67
+P18;11/24/2026 3:55:18;37;Trusting;I trust my body sensations.;3 - Occasionally;3;3.67
+P20;11/24/2026 7:08:59;1;Noticing;When I am tense I notice where the tension is located in my body.;4 - Very Frequently;4;3.75
+P20;11/24/2026 7:08:59;2;Noticing;I notice when I am uncomfortable in my body.;4 - Very Frequently;4;3.75
+P20;11/24/2026 7:08:59;3;Noticing;I notice where in my body I am comfortable.;3 - Occasionally;3;3.75
+P20;11/24/2026 7:08:59;4;Noticing;I notice changes in my breathing, such as whether it slows down or speeds up. ;4 - Very Frequently;4;3.75
+P20;11/24/2026 7:08:59;5;Not-Distracting;I ignore physical tension or discomfort until they become more severe.;1 - Very Frequently;1;1.00
+P20;11/24/2026 7:08:59;6;Not-Distracting;I distract myself from sensations of discomfort.;1 - Very Frequently;1;1.00
+P20;11/24/2026 7:08:59;7;Not-Distracting;When I feel pain or discomfort, I try to power through it.;1 - Very Frequently;1;1.00
+P20;11/24/2026 7:08:59;8;Not-Distracting;I try to ignore pain.;1 - Very Frequently;1;1.00
+P20;11/24/2026 7:08:59;9;Not-Distracting;I push feelings of discomfort away by focusing on something.;1 - Very Frequently;1;1.00
+P20;11/24/2026 7:08:59;10;Not-Distracting;When I feel unpleasant body sensations, I occupy myself with something else so I don't have to feel them.;1 - Very Frequently;1;1.00
+P20;11/24/2026 7:08:59;11;Not-Worrying;When I feel physical pain, I become upset.;3 - Rarely;3;2.80
+P20;11/24/2026 7:08:59;12;Not-Worrying;I start to worry that something is wrong if I feel any discomfort.;2 - Occasionally;2;2.80
+P20;11/24/2026 7:08:59;13;Not-Worrying;I can notice an unpleasant body sensation without worry about it.;4 - Very Frequently;4;2.80
+P20;11/24/2026 7:08:59;14;Not-Worrying;I can stay calm and not worry when I have feelings of discomfort or pain.;4 - Very Frequently;4;2.80
+P20;11/24/2026 7:08:59;15;Not-Worrying;When I am in discomfort or pain I can't get it out of my mind.;1 - Very Frequently;1;2.80
+P20;11/24/2026 7:08:59;16;Attention Regulation;I can pay attention to my breath without being distracted by things happening around me.;3 - Occasionally;3;3.00
+P20;11/24/2026 7:08:59;17;Attention Regulation;I can maintain awareness of my inner bodily sensations even when there is a lot going on around me.;3 - Occasionally;3;3.00
+P20;11/24/2026 7:08:59;18;Attention Regulation;When I am in converstation with someone, I can pay attention to my posture.;3 - Occasionally;3;3.00
+P20;11/24/2026 7:08:59;19;Attention Regulation;I can return awareness to my body if I am distracted.;3 - Occasionally;3;3.00
+P20;11/24/2026 7:08:59;20;Attention Regulation;I can refocus my attention from thinking to sensing my body.;3 - Occasionally;3;3.00
+P20;11/24/2026 7:08:59;21;Attention Regulation;I can maintain awareness of my whole body even when a part of me is in pain or discomfort.;4 - Very Frequently;4;3.00
+P20;11/24/2026 7:08:59;22;Attention Regulation;I am able to consciously focus on my body as a whole.;2 - Rarely;2;3.00
+P20;11/24/2026 7:08:59;23;Emotional Awareness;I notice how my body changes when I am angry.;3 - Occasionally;3;3.00
+P20;11/24/2026 7:08:59;24;Emotional Awareness;When something is wrong in my life I can feel it in my body.;3 - Occasionally;3;3.00
+P20;11/24/2026 7:08:59;25;Emotional Awareness;I notice that my body feels different after a peaceful experience.;2 - Rarely;2;3.00
+P20;11/24/2026 7:08:59;26;Emotional Awareness;I notice that my breathing becomes free and easy when I feel comfortable.;4 - Very Frequently;4;3.00
+P20;11/24/2026 7:08:59;27;Emotional Awareness;I notice how my body changes when I feel happy / joyful.;3 - Occasionally;3;3.00
+P20;11/24/2026 7:08:59;28;Self-Regulation;When I feel overwhelmed I can find a calm place inside.;4 - Very Frequently;4;3.25
+P20;11/24/2026 7:08:59;29;Self-Regulation;When I bring awareness to my body I feel a sense of calm.;3 - Occasionally;3;3.25
+P20;11/24/2026 7:08:59;30;Self-Regulation;I can use my breath to reduce tension.;3 - Occasionally;3;3.25
+P20;11/24/2026 7:08:59;31;Self-Regulation;When I am caught up in thoughts, I can calm my mind by focusing on my body / breathing.;3 - Occasionally;3;3.25
+P20;11/24/2026 7:08:59;32;Body Listening;I listen for information from my body about my emotional state.;4 - Very Frequently;4;3.33
+P20;11/24/2026 7:08:59;33;Body Listening;When I am upset, I take time to explore how my body feels.;3 - Occasionally;3;3.33
+P20;11/24/2026 7:08:59;34;Body Listening;I listen to my body to inform me about what to do.;3 - Occasionally;3;3.33
+P20;11/24/2026 7:08:59;35;Trusting;I am at home in my body.;4 - Very Frequently;4;4.00
+P20;11/24/2026 7:08:59;36;Trusting;I feel my body is a safe place.;4 - Very Frequently;4;4.00
+P20;11/24/2026 7:08:59;37;Trusting;I trust my body sensations.;4 - Very Frequently;4;4.00
+P21;11/25/2026 12:47:50;1;Noticing;When I am tense I notice where the tension is located in my body.;1 - Very Rarely;1;2.50
+P21;11/25/2026 12:47:50;2;Noticing;I notice when I am uncomfortable in my body.;4 - Very Frequently;4;2.50
+P21;11/25/2026 12:47:50;3;Noticing;I notice where in my body I am comfortable.;3 - Occasionally;3;2.50
+P21;11/25/2026 12:47:50;4;Noticing;I notice changes in my breathing, such as whether it slows down or speeds up. ;2 - Rarely;2;2.50
+P21;11/25/2026 12:47:50;5;Not-Distracting;I ignore physical tension or discomfort until they become more severe.;2 - Occasionally;2;2.67
+P21;11/25/2026 12:47:50;6;Not-Distracting;I distract myself from sensations of discomfort.;4 - Very Rarely;4;2.67
+P21;11/25/2026 12:47:50;7;Not-Distracting;When I feel pain or discomfort, I try to power through it.;3 - Rarely;3;2.67
+P21;11/25/2026 12:47:50;8;Not-Distracting;I try to ignore pain.;3 - Rarely;3;2.67
+P21;11/25/2026 12:47:50;9;Not-Distracting;I push feelings of discomfort away by focusing on something.;2 - Occasionally;2;2.67
+P21;11/25/2026 12:47:50;10;Not-Distracting;When I feel unpleasant body sensations, I occupy myself with something else so I don't have to feel them.;2 - Occasionally;2;2.67
+P21;11/25/2026 12:47:50;11;Not-Worrying;When I feel physical pain, I become upset.;1 - Very Frequently;1;1.80
+P21;11/25/2026 12:47:50;12;Not-Worrying;I start to worry that something is wrong if I feel any discomfort.;1 - Very Frequently;1;1.80
+P21;11/25/2026 12:47:50;13;Not-Worrying;I can notice an unpleasant body sensation without worry about it.;3 - Occasionally;3;1.80
+P21;11/25/2026 12:47:50;14;Not-Worrying;I can stay calm and not worry when I have feelings of discomfort or pain.;3 - Occasionally;3;1.80
+P21;11/25/2026 12:47:50;15;Not-Worrying;When I am in discomfort or pain I can't get it out of my mind.;1 - Very Frequently;1;1.80
+P21;11/25/2026 12:47:50;16;Attention Regulation;I can pay attention to my breath without being distracted by things happening around me.;5 - Always;5;4.14
+P21;11/25/2026 12:47:50;17;Attention Regulation;I can maintain awareness of my inner bodily sensations even when there is a lot going on around me.;5 - Always;5;4.14
+P21;11/25/2026 12:47:50;18;Attention Regulation;When I am in converstation with someone, I can pay attention to my posture.;3 - Occasionally;3;4.14
+P21;11/25/2026 12:47:50;19;Attention Regulation;I can return awareness to my body if I am distracted.;5 - Always;5;4.14
+P21;11/25/2026 12:47:50;20;Attention Regulation;I can refocus my attention from thinking to sensing my body.;5 - Always;5;4.14
+P21;11/25/2026 12:47:50;21;Attention Regulation;I can maintain awareness of my whole body even when a part of me is in pain or discomfort.;4 - Very Frequently;4;4.14
+P21;11/25/2026 12:47:50;22;Attention Regulation;I am able to consciously focus on my body as a whole.;2 - Rarely;2;4.14
+P21;11/25/2026 12:47:50;23;Emotional Awareness;I notice how my body changes when I am angry.;3 - Occasionally;3;4.20
+P21;11/25/2026 12:47:50;24;Emotional Awareness;When something is wrong in my life I can feel it in my body.;4 - Very Frequently;4;4.20
+P21;11/25/2026 12:47:50;25;Emotional Awareness;I notice that my body feels different after a peaceful experience.;5 - Always;5;4.20
+P21;11/25/2026 12:47:50;26;Emotional Awareness;I notice that my breathing becomes free and easy when I feel comfortable.;5 - Always;5;4.20
+P21;11/25/2026 12:47:50;27;Emotional Awareness;I notice how my body changes when I feel happy / joyful.;4 - Very Frequently;4;4.20
+P21;11/25/2026 12:47:50;28;Self-Regulation;When I feel overwhelmed I can find a calm place inside.;3 - Occasionally;3;4.50
+P21;11/25/2026 12:47:50;29;Self-Regulation;When I bring awareness to my body I feel a sense of calm.;5 - Always;5;4.50
+P21;11/25/2026 12:47:50;30;Self-Regulation;I can use my breath to reduce tension.;5 - Always;5;4.50
+P21;11/25/2026 12:47:50;31;Self-Regulation;When I am caught up in thoughts, I can calm my mind by focusing on my body / breathing.;5 - Always;5;4.50
+P21;11/25/2026 12:47:50;32;Body Listening;I listen for information from my body about my emotional state.;3 - Occasionally;3;3.67
+P21;11/25/2026 12:47:50;33;Body Listening;When I am upset, I take time to explore how my body feels.;4 - Very Frequently;4;3.67
+P21;11/25/2026 12:47:50;34;Body Listening;I listen to my body to inform me about what to do.;4 - Very Frequently;4;3.67
+P21;11/25/2026 12:47:50;35;Trusting;I am at home in my body.;5 - Always;5;4.67
+P21;11/25/2026 12:47:50;36;Trusting;I feel my body is a safe place.;4 - Very Frequently;4;4.67
+P21;11/25/2026 12:47:50;37;Trusting;I trust my body sensations.;5 - Always;5;4.67
+P22;11/23/2026 4:48:42;1;Noticing;When I am tense I notice where the tension is located in my body.;3 - Occasionally;3;2.50
+P22;11/23/2026 4:48:42;2;Noticing;I notice when I am uncomfortable in my body.;4 - Very Frequently;4;2.50
+P22;11/23/2026 4:48:42;3;Noticing;I notice where in my body I am comfortable.;1 - Very Rarely;1;2.50
+P22;11/23/2026 4:48:42;4;Noticing;I notice changes in my breathing, such as whether it slows down or speeds up. ;2 - Rarely;2;2.50
+P22;11/23/2026 4:48:42;5;Not-Distracting;I ignore physical tension or discomfort until they become more severe.;1 - Very Frequently;1;2.17
+P22;11/23/2026 4:48:42;6;Not-Distracting;I distract myself from sensations of discomfort.;2 - Occasionally;2;2.17
+P22;11/23/2026 4:48:42;7;Not-Distracting;When I feel pain or discomfort, I try to power through it.;2 - Occasionally;2;2.17
+P22;11/23/2026 4:48:42;8;Not-Distracting;I try to ignore pain.;2 - Occasionally;2;2.17
+P22;11/23/2026 4:48:42;9;Not-Distracting;I push feelings of discomfort away by focusing on something.;3 - Rarely;3;2.17
+P22;11/23/2026 4:48:42;10;Not-Distracting;When I feel unpleasant body sensations, I occupy myself with something else so I don't have to feel them.;3 - Rarely;3;2.17
+P22;11/23/2026 4:48:42;11;Not-Worrying;When I feel physical pain, I become upset.;4 - Very Rarely;4;3.40
+P22;11/23/2026 4:48:42;12;Not-Worrying;I start to worry that something is wrong if I feel any discomfort.;3 - Rarely;3;3.40
+P22;11/23/2026 4:48:42;13;Not-Worrying;I can notice an unpleasant body sensation without worry about it.;3 - Occasionally;3;3.40
+P22;11/23/2026 4:48:42;14;Not-Worrying;I can stay calm and not worry when I have feelings of discomfort or pain.;3 - Occasionally;3;3.40
+P22;11/23/2026 4:48:42;15;Not-Worrying;When I am in discomfort or pain I can't get it out of my mind.;4 - Very Rarely;4;3.40
+P22;11/23/2026 4:48:42;16;Attention Regulation;I can pay attention to my breath without being distracted by things happening around me.;1 - Very Rarely;1;2.14
+P22;11/23/2026 4:48:42;17;Attention Regulation;I can maintain awareness of my inner bodily sensations even when there is a lot going on around me.;1 - Very Rarely;1;2.14
+P22;11/23/2026 4:48:42;18;Attention Regulation;When I am in converstation with someone, I can pay attention to my posture.;3 - Occasionally;3;2.14
+P22;11/23/2026 4:48:42;19;Attention Regulation;I can return awareness to my body if I am distracted.;3 - Occasionally;3;2.14
+P22;11/23/2026 4:48:42;20;Attention Regulation;I can refocus my attention from thinking to sensing my body.;2 - Rarely;2;2.14
+P22;11/23/2026 4:48:42;21;Attention Regulation;I can maintain awareness of my whole body even when a part of me is in pain or discomfort.;2 - Rarely;2;2.14
+P22;11/23/2026 4:48:42;22;Attention Regulation;I am able to consciously focus on my body as a whole.;3 - Occasionally;3;2.14
+P22;11/23/2026 4:48:42;23;Emotional Awareness;I notice how my body changes when I am angry.;3 - Occasionally;3;2.80
+P22;11/23/2026 4:48:42;24;Emotional Awareness;When something is wrong in my life I can feel it in my body.;4 - Very Frequently;4;2.80
+P22;11/23/2026 4:48:42;25;Emotional Awareness;I notice that my body feels different after a peaceful experience.;2 - Rarely;2;2.80
+P22;11/23/2026 4:48:42;26;Emotional Awareness;I notice that my breathing becomes free and easy when I feel comfortable.;1 - Very Rarely;1;2.80
+P22;11/23/2026 4:48:42;27;Emotional Awareness;I notice how my body changes when I feel happy / joyful.;4 - Very Frequently;4;2.80
+P22;11/23/2026 4:48:42;28;Self-Regulation;When I feel overwhelmed I can find a calm place inside.;3 - Occasionally;3;2.75
+P22;11/23/2026 4:48:42;29;Self-Regulation;When I bring awareness to my body I feel a sense of calm.;2 - Rarely;2;2.75
+P22;11/23/2026 4:48:42;30;Self-Regulation;I can use my breath to reduce tension.;3 - Occasionally;3;2.75
+P22;11/23/2026 4:48:42;31;Self-Regulation;When I am caught up in thoughts, I can calm my mind by focusing on my body / breathing.;3 - Occasionally;3;2.75
+P22;11/23/2026 4:48:42;32;Body Listening;I listen for information from my body about my emotional state.;2 - Rarely;2;2.67
+P22;11/23/2026 4:48:42;33;Body Listening;When I am upset, I take time to explore how my body feels.;3 - Occasionally;3;2.67
+P22;11/23/2026 4:48:42;34;Body Listening;I listen to my body to inform me about what to do.;3 - Occasionally;3;2.67
+P22;11/23/2026 4:48:42;35;Trusting;I am at home in my body.;5 - Always;5;4.67
+P22;11/23/2026 4:48:42;36;Trusting;I feel my body is a safe place.;5 - Always;5;4.67
+P22;11/23/2026 4:48:42;37;Trusting;I trust my body sensations.;4 - Very Frequently;4;4.67

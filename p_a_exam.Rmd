@@ -1,0 +1,395 @@
+---
+title: "perception_action_exam"
+author: "Isabella Magnoni"
+date: "2026-12-03"
+output: pdf_document
+---
+
+# =====================================================================
+# Perception & Action Exam Fall 2026
+# Effects of Mindful Body Scanning on Somatosensation
+# =====================================================================
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE)
+library(lme4)
+library(lmerTest)
+library(psych)
+library(boot)
+library(pwr)
+library(tidyverse)
+```
+
+
+# 1. LOAD DATA
+
+```{r}
+blocks <- read_delim("Data/blocks.csv", delim = ";")   # one row per block (4 per participant)
+trials <- read_delim("Data/trials.csv", delim = ";")   # one row per trial (40 per block)
+
+```
+
+# 2. WRANGLE DATA 
+
+```{r}
+
+# ---------------------------------------------------------------------
+# Add Group
+# ---------------------------------------------------------------------
+
+# I need to add a group variable that tells us who did which condition first. We'll
+# name it according to the condition convention so it's easy to understand.
+
+#    Group A = active control first, Group B = body scan first
+
+blocks <- blocks %>%
+  group_by(participant) %>%     # do the next step separately for each participant
+  mutate(group = case_when(
+    # condition[session == 1] = this participant's conditions in session 1
+    # [1] = take the first one (both session 1 rows have the same condition)
+    condition[session == 1][1] == "A" ~ "A",
+    condition[session == 1][1] == "B" ~ "B")) %>%
+  ungroup()                     # remove the grouping so later steps use all rows
+```
+
+```{r}
+# ---------------------------------------------------------------------
+# Summarise trial-level data per block
+# ---------------------------------------------------------------------
+
+# blocks already has accuracy (all 40 trials), reversals and threshold_mm
+# from the sheet. From trials we only need what blocks doesn't have.
+
+trial_summary <- trials %>%
+  filter(!is.na(correct)) %>%                  # drop empty rows (P08, P15, P16, P19 S2)
+  group_by(block) %>%                          # one result per block
+  summarise(
+    # accuracy on trials 21-40 only, used for the chance rule
+    acc_last20 = mean(correct[trial > 20]),
+    # TRUE if the staircase reached the 45 mm maximum at any point in the block
+    hit_ceiling = any(caliper_setting_mm == 45),
+    # caliper settings on reversal trials -> keep the last 4 (the same ones
+    # the threshold formula averages) -> count how many are 2.5 mm
+    n_floor_last4 = sum(tail(caliper_setting_mm[reversals == 1], 4) == 2.5),
+    .groups = "drop")                          # remove the grouping afterwards
+
+# CHECK: does every summarised block exist in blocks?
+# anti_join() keeps rows in trial_summary with NO match in blocks
+# -> should return 0 rows. If not, the block numbers differ between sheets.
+anti_join(trial_summary, blocks, by = "block")
+
+# add the three new columns onto the matching block rows
+blocks <- blocks %>%
+  left_join(trial_summary, by = "block")
+```
+
+# 3. EXCLUSIONS AND FLAGS
+
+```{r}
+# ---------------------------------------------------------------------
+# Exclusions Values for the MAD rule for extreme values
+# ---------------------------------------------------------------------
+
+# thresholds are right-skewed, so the rule is applied on the log scale
+blocks <- blocks %>%
+  mutate(log_threshold = log(threshold_mm))
+
+med_log <- median(blocks$log_threshold, na.rm = TRUE)  # median across all blocks
+mad_log <- mad(blocks$log_threshold, na.rm = TRUE)     # mad() already multiplies by 1.4826
+```
+
+```{r}
+# ---------------------------------------------------------------------
+# Exclusion and flag columns (TRUE / FALSE)
+# ---------------------------------------------------------------------
+
+# !is.na(x) & ... gives FALSE (not NA) for blocks without data
+blocks <- blocks %>%
+  mutate(
+    
+### --- noting hard exclusions ---
+    exclude_no_data = is.na(threshold_mm),                      # P08, P15, P16, P19 S2
+    exclude_chance  = !is.na(acc_last20) & acc_last20 <= 0.55,  # chance performance
+
+    
+### --- sensitivity check flags ---
+    flag_floor      = !is.na(n_floor_last4) & n_floor_last4 >= 2,          # >= 2 of last 4 reversals at 2.5 mm
+    flag_ceiling    = !is.na(hit_ceiling) & hit_ceiling & !exclude_chance, # reached 45 mm, not at chance
+    flag_reversals  = !is.na(reversals) & reversals < 6,                   # fewer than 6 reversals
+    flag_mad        = !is.na(log_threshold) &
+                      abs(log_threshold - med_log) > 2.5 * mad_log,        # > 2.5 MAD from median
+    flag_health     = participant %in% c("P04", "P14", "P17", "P18"),      # intake form health conditions
+    # P05: disruption in the body scan session (condition B) -> whole session
+    # P22: pink noise problem in session 1 -> whole session
+    flag_protocol   = (participant == "P05" & condition == "B") |
+                      (participant == "P22" & session == 1),
+    # P19: reported discomfort
+    flag_discomfort = participant == "P19")
+
+# ---------------------------------------------------------------------
+# Overview of flagged participants
+# ---------------------------------------------------------------------
+
+flags_sensitivity_check <- blocks %>%
+  pivot_longer(cols = exclude_no_data:flag_discomfort,  # stack all flag columns into one
+               names_to = "flag",                       # column with the flag name
+               values_to = "flagged") %>%               # column with TRUE/FALSE
+  filter(flagged) %>%                                   # keep only TRUE rows
+  distinct(participant, flag) %>%                       # one row per participant x flag
+  arrange(participant)                                  # sort by participant
+
+flags_sensitivity_check
+
+# ---------------------------------------------------------------------
+# Setting up the new clean blocks df without exclusions 
+# ---------------------------------------------------------------------
+
+blocks_clean <- blocks %>%
+  filter(!exclude_no_data, !exclude_chance)
+
+# Categorical variables -> factors. 
+
+# Remember that reference levels are alphabetical:
+#   condition: A (active control) is the reference
+#   type: "Baseline" is the reference
+#   group: A (control first) is the reference
+
+blocks_clean$participant <- factor(blocks_clean$participant)
+blocks_clean$session     <- factor(blocks_clean$session)
+blocks_clean$condition   <- factor(blocks_clean$condition)
+blocks_clean$type        <- factor(blocks_clean$type)
+blocks_clean$group       <- factor(blocks_clean$group)
+
+# Check: types and missing values
+str(blocks_clean)
+colSums(is.na(blocks_clean))
+
+```
+# 5. DESCRIBE AND PLOT
+
+```{r}
+# Final N = number of participants with at least one usable block
+n_distinct(blocks_clean$participant)
+
+# Mean and SD of thresholds per condition x type
+blocks_clean %>%
+  group_by(condition, type) %>%
+  summarise(mean_threshold = mean(threshold_mm),
+            sd_threshold   = sd(threshold_mm),
+            n_blocks       = n(),
+            .groups = "drop")
+
+# Histograms: raw thresholds are right-skewed, the log scale should look more symmetric
+ggplot(blocks_clean, aes(x = threshold_mm)) +
+  geom_histogram(bins = 15) +
+  labs(title = "Thresholds (raw)", x = "Threshold (mm)")
+
+ggplot(blocks_clean, aes(x = log_threshold)) +
+  geom_histogram(bins = 15) +
+  labs(title = "Thresholds (log)", x = "log(threshold)")
+
+# Paired-line plot: one line per participant from Baseline to Post, per condition
+ggplot(blocks_clean, aes(x = type, y = threshold_mm, group = participant)) +
+  geom_line(alpha = 0.4) +                       # one grey line per participant
+  geom_point(alpha = 0.4) +
+  stat_summary(aes(group = 1), fun = mean,       # thick line = group mean
+               geom = "line", linewidth = 1.2, colour = "darkred") +
+  facet_wrap(~ condition,
+             labeller = as_labeller(c(A = "Active control", B = "Body scan"))) +
+  labs(x = NULL, y = "Threshold (mm)")
+```
+
+# 6. RELIABILITY
+
+```{r}
+# Do people with a low baseline in session 1 also have a low baseline in session 2?
+baseline_wide <- blocks_clean %>%
+  filter(type == "Baseline") %>%
+  select(participant, session, log_threshold) %>%
+  pivot_wider(names_from = session,              # one column per session
+              values_from = log_threshold,
+              names_prefix = "session_")         # columns: session_1, session_2
+
+cor.test(baseline_wide$session_1, baseline_wide$session_2)
+# cor.test() drops participants missing one of the two baselines automatically.
+# This r is also the "rho" you can plug into (1 + rho) / 2 to compare
+# change-score and baseline-adjusted models.
+```
+# 7. Q1: BODY SCAN AND SOMATOSENSORY DISCRIMINATION
+
+```{r}
+# ---------------------------------------------------------------------
+# H1a: Bodyscan will improve accuracy
+# ---------------------------------------------------------------------
+
+# Add group and the hard-exclusion columns from blocks onto every trial
+trials_clean <- trials %>%
+  left_join(select(blocks, block, group, exclude_no_data, exclude_chance),
+            by = "block") %>%
+  filter(!is.na(correct), !exclude_no_data, !exclude_chance)
+
+trials_clean$participant <- factor(trials_clean$participant)
+trials_clean$condition   <- factor(trials_clean$condition)
+trials_clean$type        <- factor(trials_clean$type)
+trials_clean$group       <- factor(trials_clean$group)
+
+model_h1a <- glmer(correct ~ caliper_setting_mm + condition * type + group +
+                     (1 | participant),
+                   data = trials_clean,
+                   family = binomial(link = "logit"),
+                   control = glmerControl(optimizer = "bobyqa"))
+summary(model_h1a)
+
+# KEY TERM: conditionB:typePost-intervention
+#   positive = higher log-odds of a correct answer at the SAME separation
+#   after body scan -> supports H1a
+# Convert to probabilities with invlogit() (boot package) as in Assignment 1.
+
+# LIMITATION NOTE: in a staircase, the separation on each trial depends on the
+# previous answers, so trials are not independent. The model treats them as
+# independent given separation. Mention this in Limitations.
+```
+
+```{r}
+# ---------------------------------------------------------------------
+# H1b: Bodyscan will lower thresholds  
+# ---------------------------------------------------------------------
+
+model_h1b <- lmer(log_threshold ~ condition * type + group + (1 | participant),
+                  data = blocks_clean)
+summary(model_h1b)
+
+# KEY TERM: conditionB:typePost-intervention
+#   negative = threshold dropped MORE after body scan than after control -> supports H1b
+# lmerTest gives the p-value in summary().
+# To read it in mm: exp(estimate) = ratio of change, e.g. exp(-0.10) = 0.90 = 10% lower
+```
+
+```{r}
+# ---------------------------------------------------------------------
+# H1b robustness: baseline-adjusted model 
+# ---------------------------------------------------------------------
+
+# One row per participant x session, with pre and post side by side
+blocks_prepost <- blocks_clean %>%
+  select(participant, session, condition, group, type, log_threshold) %>%
+  pivot_wider(names_from = type, values_from = log_threshold) %>%
+  rename(pre = Baseline, post = `Post-intervention`) %>%   # backticks because of the "-"
+  filter(!is.na(pre), !is.na(post))                         # keep complete pairs only
+
+model_h1b_adj <- lmer(post ~ pre + condition + group + (1 | participant),
+                      data = blocks_prepost)
+summary(model_h1b_adj)
+
+# KEY TERM: conditionB
+#   negative = lower post threshold than predicted from baseline after body scan
+# NOTE: only 2 rows per participant here; "boundary (singular) fit" means 
+# participant intercept is ~0. Report it and compare with lm() without it.
+```
+```{r}
+# ---------------------------------------------------------------------
+# Carryover effects check 
+# ---------------------------------------------------------------------
+
+# Does the body scan effect differ depending on which condition came first?
+model_carry <- lmer(log_threshold ~ condition * type * group + (1 | participant),
+                    data = blocks_clean)
+
+# Likelihood ratio test: does adding the group interactions improve the fit?
+# anova() refits both models with ML automatically, as in Methods 3.
+anova(model_h1b, model_carry)
+
+# INTERPRETATION NOTE: in a 2x2 crossover, "condition x group" is the same as
+# a session 1 vs session 2 difference. So a significant result can mean
+# carryover OR a learning effect between sessions; the design can't separate them.
+```
+```{r}
+# ---------------------------------------------------------------------
+# Sensitivity check
+# ---------------------------------------------------------------------
+# Here we'll re-run the H1b threshold model without each type of flag
+
+m_floor      <- lmer(log_threshold ~ condition * type + group + (1 | participant),
+                     data = filter(blocks_clean, !flag_floor))
+m_ceiling    <- lmer(log_threshold ~ condition * type + group + (1 | participant),
+                     data = filter(blocks_clean, !flag_ceiling))
+m_reversals  <- lmer(log_threshold ~ condition * type + group + (1 | participant),
+                     data = filter(blocks_clean, !flag_reversals))
+m_mad        <- lmer(log_threshold ~ condition * type + group + (1 | participant),
+                     data = filter(blocks_clean, !flag_mad))
+m_health     <- lmer(log_threshold ~ condition * type + group + (1 | participant),
+                     data = filter(blocks_clean, !flag_health))
+m_protocol   <- lmer(log_threshold ~ condition * type + group + (1 | participant),
+                     data = filter(blocks_clean, !flag_protocol))
+m_discomfort <- lmer(log_threshold ~ condition * type + group + (1 | participant),
+                     data = filter(blocks_clean, !flag_discomfort))
+
+# Summary table: the interaction estimate and p-value from each model
+key <- "conditionB:typePost-intervention"   # the row name of the key term
+
+sensitivity_table <- data.frame(
+  model    = c("primary", "no floor", "no ceiling", "no low reversals",
+               "no MAD outliers", "no health", "no protocol", "no discomfort"),
+  estimate = c(coef(summary(model_h1b))[key, "Estimate"],
+               coef(summary(m_floor))[key, "Estimate"],
+               coef(summary(m_ceiling))[key, "Estimate"],
+               coef(summary(m_reversals))[key, "Estimate"],
+               coef(summary(m_mad))[key, "Estimate"],
+               coef(summary(m_health))[key, "Estimate"],
+               coef(summary(m_protocol))[key, "Estimate"],
+               coef(summary(m_discomfort))[key, "Estimate"]),
+  p_value  = c(coef(summary(model_h1b))[key, "Pr(>|t|)"],
+               coef(summary(m_floor))[key, "Pr(>|t|)"],
+               coef(summary(m_ceiling))[key, "Pr(>|t|)"],
+               coef(summary(m_reversals))[key, "Pr(>|t|)"],
+               coef(summary(m_mad))[key, "Pr(>|t|)"],
+               coef(summary(m_health))[key, "Pr(>|t|)"],
+               coef(summary(m_protocol))[key, "Pr(>|t|)"],
+               coef(summary(m_discomfort))[key, "Pr(>|t|)"]))
+
+sensitivity_table
+# What to look for: does the estimate keep the same sign and similar size?
+```
+# 8. WRAP-UP FOR Q1: NULL RESULTS
+
+```{r}
+# ---------------------------------------------------------------------
+# Key effects with 95% CIs (estimate ± 1.96 x SE), on a readable scale
+# ---------------------------------------------------------------------
+
+key <- "conditionB:typePost-intervention"
+
+# H1b (thresholds, log scale)
+est_h1b <- coef(summary(model_h1b))[key, "Estimate"]
+se_h1b  <- coef(summary(model_h1b))[key, "Std. Error"]
+ci_h1b  <- c(est_h1b - 1.96 * se_h1b, est_h1b + 1.96 * se_h1b)
+
+exp(est_h1b)   # ratio: below 1 = thresholds fell more after body scan
+exp(ci_h1b)    # 95% CI for the ratio
+
+# H1a (accuracy, log-odds scale)
+est_h1a <- coef(summary(model_h1a))[key, "Estimate"]
+se_h1a  <- coef(summary(model_h1a))[key, "Std. Error"]
+ci_h1a  <- c(est_h1a - 1.96 * se_h1a, est_h1a + 1.96 * se_h1a)
+
+exp(est_h1a)   # odds ratio: above 1 = higher odds of being correct after body scan
+exp(ci_h1a)    # 95% CI for the odds ratio
+```
+
+```{r}
+# ---------------------------------------------------------------------
+# Singular fit in the baseline-adjusted model
+# ---------------------------------------------------------------------
+
+# Participant variance was 0, so refit without the random intercept
+model_h1b_adj_lm <- lm(post ~ pre + condition + group, data = blocks_prepost)
+summary(model_h1b_adj_lm)
+# Compare the conditionB estimate and SE with the lmer version.
+
+# NOTE (Limitations): with ~19 participants, small effects may be missed.
+# A non-significant result is not evidence that the effect is zero:
+# the CI shows which effect sizes are still compatible with the data.
+```
+
+                             # 95% CI for the odds ratio
+
