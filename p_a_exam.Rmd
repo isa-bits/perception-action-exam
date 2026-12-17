@@ -15,6 +15,8 @@ knitr::opts_chunk$set(echo = TRUE)
 library(lme4)
 library(lmerTest)
 library(tidyverse)
+
+select <- dplyr::select
 ```
 
 ```{r citations}
@@ -88,7 +90,7 @@ blocks <- blocks %>%
   left_join(trial_summary, by = "block")
 ```
 
-# 3. EXCLUSIONS AND SENSITIVITY CHECK
+# 3. EXCLUSIONS AND SENSITIVITY FLAGS
 
 ```{r hard-exclusions}
 # ---------------------------------------------------------------------
@@ -185,7 +187,7 @@ blocks <- blocks %>%
                       abs(log_threshold - med_log) > 2.5 * mad_log,        # > 2.5 MAD from median
     flag_health     = participant %in% c("P04", "P14", "P17", "P18"),      # intake form health conditions
     # P05: disruption in the body scan session (condition B) -> whole session
-    # P22: pink noise problem in session 1 -> whole session
+    # (P22 is not here: it is a hard exclusion, see exclude_protocol_error)
     flag_protocol   = (participant == "P05" & condition == "B"),
     # P19: reported discomfort
     flag_discomfort = participant == "P19")
@@ -323,15 +325,16 @@ ggplot(blocks_clean, aes(x = type, y = accuracy, group = participant)) +
 # and the axis label to "% correct".
 # NOTE: the 2-down-1-up staircase pushes block accuracy towards ~70.7%,
 # so this plot is descriptive only. The H1a test is the trial-level model
-# in section 7, which compares accuracy at the SAME caliper separation.
+# in section 6, which compares accuracy at the SAME caliper separation.
 ```
 
 # 5. RELIABILITY
 
 ```{r reliability}
 # Do people with a low baseline in session 1 also have a low baseline in session 2?
+# (test-retest reliability of the 2POD threshold, descriptive only)
 baseline_wide <- blocks_clean %>%
-  filter(type == "Baseline") %>%
+  filter(type == "Baseline") %>%                 # baseline blocks only
   select(participant, session, log_threshold) %>%
   pivot_wider(names_from = session,              # one column per session
               values_from = log_threshold,
@@ -339,8 +342,6 @@ baseline_wide <- blocks_clean %>%
 
 cor.test(baseline_wide$session_1, baseline_wide$session_2)
 # cor.test() drops participants missing one of the two baselines automatically.
-# This r is also the "rho" you can plug into (1 + rho) / 2 to compare
-# change-score and baseline-adjusted models.
 ```
 
 # 6. Q1: BODY SCAN AND SOMATOSENSORY DISCRIMINATION
@@ -354,15 +355,11 @@ cor.test(baseline_wide$session_1, baseline_wide$session_2)
 #
 # STRUCTURE
 #   Step 0  Prepare the trial data (all new variables made here, once)
-#   Step 1  Primary model                       -> the confirmatory H1a test
-#   Step 2  Fit check                           -> does the primary model fit?
-#   Step 3  Robustness models, ONE change each  -> does the H1a estimate hold?
-#             3a  + random slope for separation   (1 + sep_c | participant)
-#             3b  + drift over the block          + trial_c
-#             3c  + trial-to-trial clustering     + prev_correct
-#   Step 4  Summary table of the key term across all models
+#   Step 1  Primary model  -> the confirmatory H1a test
+#   Step 2  Fit check      -> do the model's predictions match the data?
+#   (Sensitivity models for H1a are in section 7, together with H1b)
 #
-# KEY TERM in every model: conditionB:typePost-intervention
+# KEY TERM: conditionB:typePost-intervention
 #
 #   positive = bigger Baseline -> Post increase in the log-odds of a correct
 #   answer after the body scan than after the active control -> supports H1a
@@ -372,11 +369,14 @@ cor.test(baseline_wide$session_1, baseline_wide$session_2)
 # STEP 0: Prepare the trial data
 # ---------------------------------------------------------------------
 
-# Add group and the hard-exclusion columns from blocks onto every trial,
-# then keep only trials with a response from blocks that passed exclusions
+# Add group, the hard-exclusion columns AND the flags that apply to H1a
+# from blocks onto every trial. The flags are needed for the sensitivity
+# models in section 7. Then keep only trials with a response from blocks
+# that passed the hard exclusions.
 trials_clean <- trials %>%
-  left_join(select(blocks, block, group, exclude_no_data, 
-                   exclude_protocol_error, exclude_chance),
+  left_join(select(blocks, block, group,
+                   exclude_no_data, exclude_protocol_error, exclude_chance,
+                   flag_low_acc, flag_health, flag_protocol, flag_discomfort),
             by = "block") %>%
   filter(!is.na(correct), !exclude_no_data, !exclude_protocol_error, !exclude_chance)
 
@@ -392,21 +392,14 @@ levels(trials_clean$condition)  # should be "A" (control) first, "B" (body scan)
 levels(trials_clean$type)       # should be "Baseline" first, "Post-intervention" second
 
 # Center separation: subtract the overall mean so 0 = average separation.
-# Used in ALL models, so the only difference between models is the term
-# we add. (Centering only changes the intercept; the H1a estimate is the
+# (Centering only changes the intercept; the H1a estimate is the
 # same as with raw caliper_setting_mm.)
 trials_clean$sep_c <- trials_clean$caliper_setting_mm -
   mean(trials_clean$caliper_setting_mm)
 
-# Trial-history variables, made separately within each block
-trials_clean <- trials_clean %>%
-  group_by(block) %>%                          # one block at a time
-  arrange(trial, .by_group = TRUE) %>%         # make sure trials are in order
-  mutate(prev_correct = lag(correct),          # was the PREVIOUS trial correct? (NA on trial 1)
-         trial_c      = trial - 20.5) %>%      # centred trial number (trials 1-40 -> mean 20.5)
-  ungroup()
-
 print(paste("Mean caliper setting across all trials:", mean(trials_clean$caliper_setting_mm)))
+print(paste("Trials:", nrow(trials_clean),
+            "| Participants:", n_distinct(trials_clean$participant)))
 
 # ---------------------------------------------------------------------
 # STEP 1: Primary model (confirmatory H1a test)
@@ -428,130 +421,62 @@ summary(model_h1a)
 # ---------------------------------------------------------------------
 # STEP 2: Fit check for the primary model
 # ---------------------------------------------------------------------
+# Question: at each caliper separation, does the proportion of correct
+# answers the model PREDICTS match the proportion we OBSERVED?
+#
 # fitted() = each trial's predicted P(correct) INCLUDING that person's
 # random intercept, so we compare predictions and data for the same trials.
 trials_clean$p_fitted <- fitted(model_h1a)
 
+# 2a. One row per caliper setting x condition x type
 fit_check <- trials_clean %>%
   group_by(caliper_setting_mm, condition, type) %>%
   summarise(observed  = mean(correct),     # raw proportion correct
             predicted = mean(p_fitted),    # model prediction for the same trials
-            n_trials  = n(),
-            .groups = "drop")
+            n_trials  = n(),               # how many trials this point is based on
+            .groups = "drop") %>%
+  mutate(difference = observed - predicted)  # + = model UNDER-predicts, - = model OVER-predicts
 
-# Points on the dashed diagonal = good fit
-ggplot(fit_check, aes(x = predicted, y = observed, size = n_trials)) +
-  geom_abline(intercept = 0, slope = 1, linetype = "dashed") +
-  geom_point(alpha = 0.5) +
-  facet_grid(type ~ condition,
+fit_check   # print the table
+
+# 2b. Plot: points on the dashed diagonal = good fit.
+# Point size = number of trials, so small (unreliable) points are easy to spot.
+figure_c1 <- ggplot(fit_check, aes(x = predicted, y = observed, size = n_trials)) +
+  geom_abline(intercept = 0, slope = 1, linetype = "dashed") +   # perfect fit line
+  geom_point(alpha = 0.5) +                                      # one point per setting
+  facet_grid(type ~ condition,                                   # rows = block type, columns = condition
              labeller = labeller(condition = c(A = "Active control", B = "Body scan"))) +
   labs(x = "Predicted P(correct)", y = "Observed P(correct)", size = "Trials") +
   theme_classic()
 
-# How many trials and people reach large separations? (context for the misfit)
-trials_clean %>%
-  filter(caliper_setting_mm > 30) %>%
-  group_by(condition, type) %>%
-  summarise(n_trials       = n(),
+figure_c1
+
+# Save for Appendix C (Figure C1)
+ggsave("figure_c1.png", plot = figure_c1, width = 7, height = 5, units = "in", dpi = 300)
+
+# 2c. Observed vs predicted, split at 30 mm (the staircase start value).
+# Above 30 mm is only reached after errors, so these settings have few trials.
+# Here the trials are pooled within each range, so each mean is based on
+# all trials in that range (not an average of the points in the plot).
+fit_by_range <- trials_clean %>%
+  mutate(range = if_else(caliper_setting_mm > 30, "above 30 mm", "30 mm or less")) %>%
+  group_by(range, condition, type) %>%
+  summarise(observed       = mean(correct),
+            predicted      = mean(p_fitted),
+            n_trials       = n(),
             n_participants = n_distinct(participant),
-            .groups = "drop")
+            .groups = "drop") %>%
+  mutate(difference = observed - predicted)
 
-
-# ---------------------------------------------------------------------
-# STEP 3a: + random slope for separation
-# ---------------------------------------------------------------------
-# CHANGE vs Step 1: (1 | participant) -> (1 + sep_c | participant)
-# Each person now gets their own steepness as well as their own level.
-# Question: does H1a hold when people can differ in how sharply accuracy
-# rises with separation?
-
-model_h1a_slope <- glmer(correct ~ sep_c + condition * type + group +
-                           (1 + sep_c | participant),
-                         data = trials_clean,
-                         family = binomial(link = "logit"),
-                         control = glmerControl(optimizer = "bobyqa"))
-
-# Singular fit (variance ~0 or correlation at +/-1)? If TRUE, report it
-# and rely on the Step 1 model.
-isSingular(model_h1a_slope)
-summary(model_h1a_slope)
-
-
-# ---------------------------------------------------------------------
-# STEP 3b: + drift over the block
-# ---------------------------------------------------------------------
-# CHANGE vs Step 1: + trial_c
-# trial_c = how far into the block the trial is (centred).
-#   negative estimate = accuracy drops later in the block (fatigue)
-#   positive estimate = accuracy improves later in the block (practice)
-# Question: does H1a hold once we allow for change over the 40 trials?
-
-model_h1a_drift <- glmer(correct ~ sep_c + trial_c + condition * type + group +
-                           (1 | participant),
-                         data = trials_clean,
-                         family = binomial(link = "logit"),
-                         control = glmerControl(optimizer = "bobyqa"))
-summary(model_h1a_drift)
-
-
-# ---------------------------------------------------------------------
-# STEP 3c: + trial-to-trial clustering
-# ---------------------------------------------------------------------
-# CHANGE vs Step 1: + prev_correct
-# prev_correct = 1 if the previous trial was correct, 0 if not.
-#   positive estimate = right/wrong answers come in streaks ("bad patches"),
-#   which would explain low accuracy at large separations, because the
-#   staircase only climbs after errors.
-# Question: does H1a hold once we allow for streaks?
-#
-# NOTE: trial 1 of each block has prev_correct = NA and is dropped, so this
-# model uses slightly fewer trials than Step 1.
-
-model_h1a_prev <- glmer(correct ~ sep_c + prev_correct + condition * type + group +
-                          (1 | participant),
-                        data = trials_clean,
-                        family = binomial(link = "logit"),
-                        control = glmerControl(optimizer = "bobyqa"))
-summary(model_h1a_prev)
-
-
-# ---------------------------------------------------------------------
-# STEP 4: Does the H1a estimate hold across models?
-# ---------------------------------------------------------------------
-# Same idea as the H1b sensitivity table.
-# glmer reports z-tests, so the p-value column is "Pr(>|z|)".
-
-key <- "conditionB:typePost-intervention"
-
-h1a_robustness <- data.frame(
-  model    = c("1  primary", "3a + random slope", "3b + drift", "3c + clustering"),
-  estimate = c(coef(summary(model_h1a))[key, "Estimate"],
-               coef(summary(model_h1a_slope))[key, "Estimate"],
-               coef(summary(model_h1a_drift))[key, "Estimate"],
-               coef(summary(model_h1a_prev))[key, "Estimate"]),
-  se       = c(coef(summary(model_h1a))[key, "Std. Error"],
-               coef(summary(model_h1a_slope))[key, "Std. Error"],
-               coef(summary(model_h1a_drift))[key, "Std. Error"],
-               coef(summary(model_h1a_prev))[key, "Std. Error"]),
-  p_value  = c(coef(summary(model_h1a))[key, "Pr(>|z|)"],
-               coef(summary(model_h1a_slope))[key, "Pr(>|z|)"],
-               coef(summary(model_h1a_drift))[key, "Pr(>|z|)"],
-               coef(summary(model_h1a_prev))[key, "Pr(>|z|)"]))
-
-# Odds ratio: exp(estimate). Above 1 = the Baseline -> Post increase in the
-# odds of being correct is larger after body scan than after control.
-h1a_robustness$odds_ratio <- exp(h1a_robustness$estimate)
-
-h1a_robustness
-# READ IT: does the estimate keep the same sign and similar size?
-# If yes, the misfit at large separations does not change the H1a conclusion.
-
+fit_by_range
+# READ IT: is the difference close to 0 in the "30 mm or less" rows, where
+# most trials are? How many trials and participants are in the "above 30 mm" rows?
 ```
 
 ```{r h1b}
-# ---------------------------------------------------------------------
-# H1b: Bodyscan will lower thresholds  
-# ---------------------------------------------------------------------
+# =====================================================================
+# H1b: Body scan will lower thresholds
+# =====================================================================
 
 model_h1b <- lmer(log_threshold ~ condition * type + group + (1 | participant),
                   data = blocks_clean)
@@ -563,31 +488,9 @@ summary(model_h1b)
 # To read it in mm: exp(estimate) = ratio of change, e.g. exp(-0.10) = 0.90 = 10% lower
 ```
 
-```{r h1b-adjusted}
-# ---------------------------------------------------------------------
-# H1b robustness: baseline-adjusted model 
-# ---------------------------------------------------------------------
-
-# One row per participant x session, with pre and post side by side
-blocks_prepost <- blocks_clean %>%
-  select(participant, session, condition, group, type, log_threshold) %>%
-  pivot_wider(names_from = type, values_from = log_threshold) %>%
-  rename(pre = Baseline, post = `Post-intervention`) %>%   # backticks because of the "-"
-  filter(!is.na(pre), !is.na(post))                         # keep complete pairs only
-
-model_h1b_adj <- lmer(post ~ pre + condition + group + (1 | participant),
-                      data = blocks_prepost)
-summary(model_h1b_adj)
-
-# KEY TERM: conditionB
-# negative = lower post threshold than predicted from baseline after body scan
-# NOTE: only 2 rows per participant here; "boundary (singular) fit" means 
-# participant intercept is ~0. Report it and compare with lm() without it.
-```
-
 ```{r h1-carryover}
 # ---------------------------------------------------------------------
-# Carryover effects check 
+# Carryover effects check (design check for the crossover)
 # ---------------------------------------------------------------------
 
 # Does the body scan effect differ depending on which condition came first?
@@ -603,11 +506,90 @@ anova(model_h1b, model_carry)
 # carryover OR a learning effect between sessions; the design can't separate them.
 ```
 
+# 7. SENSITIVITY ANALYSIS
+
+```{r sensitivity-setup}
+# ---------------------------------------------------------------------
+# Which flags apply to which model?
+# ---------------------------------------------------------------------
+#
+#   Flag             H1a (accuracy)  H1b (threshold)  Why
+#   floor                 -               yes          threshold calculation
+#   ceiling               -               yes          threshold calculation
+#   reversals             -               yes          threshold calculation
+#   MAD outlier           -               yes          threshold value
+#   low accuracy          (yes)           (yes)        responses -> but 0 blocks, so no model
+#   health               yes              yes          the participant's responses
+#   protocol             yes              yes          the participant's responses
+#   discomfort           yes              yes          the participant's responses
+#
+# Threshold flags describe how ONE number per block (the threshold) was
+# calculated from the last four reversals. H1a does not use that number;
+# it models every trial directly, so these flags do not apply to it.
+# Participant/session flags can affect every response, so they apply to both.
+
+# CHECK: how many blocks does each flag remove from blocks_clean?
+# (sum() of TRUE/FALSE counts the TRUEs)
+blocks_clean %>%
+  summarise(floor      = sum(flag_floor),
+            ceiling    = sum(flag_ceiling),
+            reversals  = sum(flag_reversals),
+            mad        = sum(flag_mad),
+            low_acc    = sum(flag_low_acc),   # should be 0 -> no model needed
+            health     = sum(flag_health),
+            protocol   = sum(flag_protocol),
+            discomfort = sum(flag_discomfort))
+
+key <- "conditionB:typePost-intervention"   # the row name of the key term in both models
+```
+
+```{r h1a-sensitivity}
+# ---------------------------------------------------------------------
+# H1a sensitivity: re-run the primary H1a model without each relevant flag
+# ---------------------------------------------------------------------
+# Same formula as model_h1a; only the data changes (flagged trials removed)
+
+m_h1a_health     <- glmer(correct ~ sep_c + condition * type + group + (1 | participant),
+                          data = filter(trials_clean, !flag_health),
+                          family = binomial(link = "logit"),
+                          control = glmerControl(optimizer = "bobyqa"))
+m_h1a_protocol   <- glmer(correct ~ sep_c + condition * type + group + (1 | participant),
+                          data = filter(trials_clean, !flag_protocol),
+                          family = binomial(link = "logit"),
+                          control = glmerControl(optimizer = "bobyqa"))
+m_h1a_discomfort <- glmer(correct ~ sep_c + condition * type + group + (1 | participant),
+                          data = filter(trials_clean, !flag_discomfort),
+                          family = binomial(link = "logit"),
+                          control = glmerControl(optimizer = "bobyqa"))
+
+# Summary table: the interaction estimate and p-value from each model.
+# glmer reports z-tests, so the p-value column is "Pr(>|z|)".
+# nobs() = number of trials the model was fitted to
+h1a_sensitivity <- data.frame(
+  model    = c("primary", "no health", "no protocol", "no discomfort"),
+  n_trials = c(nobs(model_h1a), nobs(m_h1a_health),
+               nobs(m_h1a_protocol), nobs(m_h1a_discomfort)),
+  estimate = c(coef(summary(model_h1a))[key, "Estimate"],
+               coef(summary(m_h1a_health))[key, "Estimate"],
+               coef(summary(m_h1a_protocol))[key, "Estimate"],
+               coef(summary(m_h1a_discomfort))[key, "Estimate"]),
+  p_value  = c(coef(summary(model_h1a))[key, "Pr(>|z|)"],
+               coef(summary(m_h1a_health))[key, "Pr(>|z|)"],
+               coef(summary(m_h1a_protocol))[key, "Pr(>|z|)"],
+               coef(summary(m_h1a_discomfort))[key, "Pr(>|z|)"]))
+
+# Odds ratio: exp(estimate), same scale as the primary H1a result
+h1a_sensitivity$odds_ratio <- exp(h1a_sensitivity$estimate)
+
+h1a_sensitivity
+# Does the estimate keep the same sign and similar size as the primary model?
+```
+
 ```{r h1b-sensitivity}
 # ---------------------------------------------------------------------
-# Sensitivity check
+# H1b sensitivity: re-run the primary H1b model without each relevant flag
 # ---------------------------------------------------------------------
-# Here we'll re-run the H1b threshold model without each type of flag
+# Same formula as model_h1b; only the data changes (flagged blocks removed)
 
 m_floor      <- lmer(log_threshold ~ condition * type + group + (1 | participant),
                      data = filter(blocks_clean, !flag_floor))
@@ -624,12 +606,13 @@ m_protocol   <- lmer(log_threshold ~ condition * type + group + (1 | participant
 m_discomfort <- lmer(log_threshold ~ condition * type + group + (1 | participant),
                      data = filter(blocks_clean, !flag_discomfort))
 
-# Summary table: the interaction estimate and p-value from each model
-key <- "conditionB:typePost-intervention"   # the row name of the key term
-
-sensitivity_table <- data.frame(
+# Summary table: the interaction estimate and p-value from each model.
+# nobs() = number of blocks the model was fitted to
+h1b_sensitivity <- data.frame(
   model    = c("primary", "no floor", "no ceiling", "no low reversals",
                "no MAD outliers", "no health", "no protocol", "no discomfort"),
+  n_blocks = c(nobs(model_h1b), nobs(m_floor), nobs(m_ceiling), nobs(m_reversals),
+               nobs(m_mad), nobs(m_health), nobs(m_protocol), nobs(m_discomfort)),
   estimate = c(coef(summary(model_h1b))[key, "Estimate"],
                coef(summary(m_floor))[key, "Estimate"],
                coef(summary(m_ceiling))[key, "Estimate"],
@@ -647,10 +630,14 @@ sensitivity_table <- data.frame(
                coef(summary(m_protocol))[key, "Pr(>|t|)"],
                coef(summary(m_discomfort))[key, "Pr(>|t|)"]))
 
-sensitivity_table
-# Does the estimate keep the same sign and similar size?
+# Ratio: exp(estimate), same scale as the primary H1b result
+h1b_sensitivity$ratio <- exp(h1b_sensitivity$estimate)
+
+h1b_sensitivity
+# Does the estimate keep the same sign and similar size as the primary model?
 ```
-# 7. WRAP-UP FOR Q1: NULL RESULTS
+
+# 8. WRAP-UP FOR Q1: KEY EFFECTS AND FIGURES
 
 ```{r h1-key-effects}
 # ---------------------------------------------------------------------
@@ -658,6 +645,14 @@ sensitivity_table
 # ---------------------------------------------------------------------
 
 key <- "conditionB:typePost-intervention"
+
+# H1a (accuracy, log-odds scale)
+est_h1a <- coef(summary(model_h1a))[key, "Estimate"]
+se_h1a  <- coef(summary(model_h1a))[key, "Std. Error"]
+ci_h1a  <- c(est_h1a - 1.96 * se_h1a, est_h1a + 1.96 * se_h1a)
+
+exp(est_h1a)   # the Baseline→Post change in the odds of being correct is X times larger in the body scan condition
+exp(ci_h1a)    # 95% CI for the odds ratio
 
 # H1b (thresholds, log scale)
 est_h1b <- coef(summary(model_h1b))[key, "Estimate"]
@@ -667,71 +662,12 @@ ci_h1b  <- c(est_h1b - 1.96 * se_h1b, est_h1b + 1.96 * se_h1b)
 exp(est_h1b)   # ratio: below 1 = thresholds fell more after body scan
 exp(ci_h1b)    # 95% CI for the ratio
 
-# H1a (accuracy, log-odds scale)
-est_h1a <- coef(summary(model_h1a))[key, "Estimate"]
-se_h1a  <- coef(summary(model_h1a))[key, "Std. Error"]
-ci_h1a  <- c(est_h1a - 1.96 * se_h1a, est_h1a + 1.96 * se_h1a)
-
-exp(est_h1a)   # the Baseline→Post change in the odds of being correct is X times larger in the body scan condition
-exp(ci_h1a)    # 95% CI for the odds ratio
-```
-
-```{r h1b-adjusted-lm}
-# ---------------------------------------------------------------------
-# Singular fit in the baseline-adjusted model
-# ---------------------------------------------------------------------
-
-# Participant variance was 0, so refit without the random intercept
-model_h1b_adj_lm <- lm(post ~ pre + condition + group, data = blocks_prepost)
-summary(model_h1b_adj_lm)
-# Compare the conditionB estimate and SE with the lmer version.
-
 # NOTE (Limitations): with ~19 participants, small effects may be missed.
 # A non-significant result is not evidence that the effect is zero:
 # the CI shows which effect sizes are still compatible with the data.
 ```
+
 ```{r h1-figures}
-# ---------------------------------------------------------------------
-# FIGURE 1 (H1b): Change in threshold, body scan vs active control
-# ---------------------------------------------------------------------
-
-# One row per participant x condition, with Baseline and Post side by side.
-# Each participant did each condition in one session, so participant +
-# condition identifies one Baseline/Post pair.
-threshold_change <- blocks_clean %>%
-  select(participant, condition, type, log_threshold) %>%   # keep only what we need
-  pivot_wider(names_from = type, values_from = log_threshold) %>%
-  mutate(change = `Post-intervention` - Baseline) %>%       # backticks because of the "-"
-  filter(!is.na(change))                                    # complete pairs only
-
-# Mean change and 95% CI per condition, computed by hand
-# (t-based CI because n is small: mean +/- t * SD / sqrt(n))
-threshold_change_summary <- threshold_change %>%
-  group_by(condition) %>%
-  summarise(mean_change = mean(change),
-            sd_change   = sd(change),
-            n           = n(),
-            ci_low      = mean_change - qt(0.975, n - 1) * sd_change / sqrt(n),
-            ci_high     = mean_change + qt(0.975, n - 1) * sd_change / sqrt(n),
-            .groups = "drop")
-
-ggplot(threshold_change, aes(x = condition, y = change)) +
-  geom_hline(yintercept = 0, linetype = "dashed") +         # 0 = no change from baseline
-  geom_line(aes(group = participant), alpha = 0.3) +        # links each person's two conditions
-  geom_point(alpha = 0.4) +                                 # one dot per participant x condition
-  geom_pointrange(data = threshold_change_summary,          # big dot + bar = mean and 95% CI
-                  aes(y = mean_change, ymin = ci_low, ymax = ci_high),
-                  colour = "darkblue", size = 0.8, linewidth = 1) +
-  scale_x_discrete(labels = c(A = "Active control", B = "Body scan")) +
-  labs(x = NULL,
-       y = "Change in log threshold (post - baseline)",
-       caption = "Below 0 = threshold fell (better acuity). Grey lines join each participant's two conditions.") +
-  theme_classic()
-
-# READING IT: H1b predicts the body scan mean sits further below 0 than the
-# control mean. The difference between the two blue dots is (approximately)
-# the conditionB:typePost-intervention estimate in model_h1b.
-
 
 # ---------------------------------------------------------------------
 # FIGURE 2 (H1a): Model-predicted accuracy across separations
@@ -773,25 +709,94 @@ observed <- trials_clean %>%
             n_trials     = n(),
             .groups = "drop")
 
-ggplot(pred_curves, aes(x = caliper_setting_mm, y = p_correct, colour = type)) +
-  geom_hline(yintercept = 0.5, linetype = "dotted") +       # chance in a 2-choice task
+# FOR THE LABEL. Create a 1-row data frame targeting only condition "A" (Active control)
+chance_label <- data.frame(
+  caliper_setting_mm = mean(range(pred_curves$caliper_setting_mm)),
+  p_correct = 0.5,
+  condition = "A",
+  label = "Chance"
+)
+
+figure_2 <- ggplot(pred_curves, aes(x = caliper_setting_mm, y = p_correct, colour = type)) +
+  geom_hline(yintercept = 0.5, linetype = "dotted") +
+  geom_label(data = chance_label,
+             aes(x = caliper_setting_mm, y = p_correct, label = label),
+             inherit.aes = FALSE,   # <-- Prevents ggplot from looking for 'type' or 'size'
+             fill = "white",
+             colour = "black",
+             hjust = 0.5,
+             vjust = 0.5,
+             size = 3) +
   geom_point(data = observed,                               # raw data: dot size = number of trials
              aes(y = prop_correct, size = n_trials), alpha = 0.4) +
-  geom_line(linewidth = 1) +                                # model curve
+  geom_line(linewidth = .75) +                                # model curve
   facet_wrap(~ condition,
              labeller = as_labeller(c(A = "Active control", B = "Body scan"))) +
   scale_colour_manual(values = c("grey50", "darkblue")) +   # Baseline grey, Post blue
-  coord_cartesian(ylim = c(0, 1)) +
-  labs(title = "Accuracy across separations was not better in the body scan condition",
-       x = "Caliper separation (mm)",
+    coord_cartesian(ylim = c(0.20, 1)) +                      # <-- Restores padding & prevents bottom cutoff
+  scale_y_continuous(breaks = seq(0.25, 1, by = 0.25)) +
+  labs(x = "Caliper separation (mm)",
        y = "P(correct)",
-       colour = NULL, size = "Trials",
-       caption = "Lines: fixed-effect predictions from model_h1a. Dots: observed proportion correct.") +
+       colour = NULL, size = "Trials") +
   theme_classic() +
   theme(legend.position = "bottom")
+
+figure_2
+
+# Save as PNG (high resolution)
+ggsave("figure_2.png", plot = figure_2, width = 8, height = 4, units = "in", dpi = 300)
 
 # READING IT: H1a predicts that in the Body scan panel the blue (Post) curve
 # sits further above the grey (Baseline) curve than in the Active control panel.
 # Because the model has no separation x condition x type term, the curves
 # can only shift, not change steepness.
+
+# ---------------------------------------------------------------------
+# FIGURE 3 (H1b): Change in threshold, body scan vs active control
+# ---------------------------------------------------------------------
+
+# One row per participant x condition, with Baseline and Post side by side.
+# Each participant did each condition in one session, so participant +
+# condition identifies one Baseline/Post pair.
+threshold_change <- blocks_clean %>%
+  select(participant, condition, type, log_threshold) %>%   # keep only what we need
+  pivot_wider(names_from = type, values_from = log_threshold) %>%
+  mutate(change = `Post-intervention` - Baseline) %>%       # backticks because of the "-"
+  filter(!is.na(change))                                    # complete pairs only
+
+# Mean change and 95% CI per condition, computed by hand
+# (t-based CI because n is small: mean +/- t * SD / sqrt(n))
+threshold_change_summary <- threshold_change %>%
+  group_by(condition) %>%
+  summarise(mean_change = mean(change),
+            sd_change   = sd(change),
+            n           = n(),
+            ci_low      = mean_change - qt(0.975, n - 1) * sd_change / sqrt(n),
+            ci_high     = mean_change + qt(0.975, n - 1) * sd_change / sqrt(n),
+            .groups = "drop")
+
+figure_3 <- ggplot(threshold_change, aes(x = condition, y = change)) +
+  geom_hline(yintercept = 0, linetype = "dashed") +
+  geom_line(aes(group = participant), alpha = 0.25) +       # Slightly lighter lines so summary pops
+  geom_point(alpha = 0.35) +
+  geom_crossbar(data = threshold_change_summary,            # <-- Replaces pointrange with a bold box
+                aes(y = mean_change, ymin = ci_low, ymax = ci_high),
+                width = 0.1, fill = "darkblue", colour = "darkblue", alpha = 0.25, linewidth = 0.8) +
+  scale_x_discrete(labels = c(A = "Active control", B = "Body scan")) +
+  labs(x = NULL,
+       y = "Change in log threshold (post - baseline)") +
+  theme_classic() +
+  theme(
+    axis.text.x = element_text(size = 11, colour = "black") # Matches y-axis title size & colour
+  )
+
+figure_3
+
+# Save as PNG (high resolution)
+ggsave("figure_3.png", plot = figure_3, width = 8, height = 4, units = "in", dpi = 300)
+
+# READING IT: H1b predicts the body scan mean sits further below 0 than the
+# control mean. The difference between the two blue dots is (approximately)
+# the conditionB:typePost-intervention estimate in model_h1b.
+
 ```
